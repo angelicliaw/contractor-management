@@ -1,0 +1,28 @@
+<!-- 進場管制－異常紀錄（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#entry-live">即時在場</a><a class="tab" href="#entry-log">進出紀錄</a><a class="tab is-active" href="#entry-exceptions" aria-current="page">異常紀錄</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">異常記錄</h2>
+  </div>
+  <div class="toolbar row gap-8 jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">人員</button><button type="button" class="segmented__item" role="tab" aria-selected="false">車輛</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:240px"><button type="button" class="control control--outlined range" data-range="date" data-start="2026.12.01" data-end="2026.12.31"><span>2026.12.01</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    </div>
+    <div class="row jc-e ai-c flex-none">
+      <button type="button" class="icon-btn" data-export aria-label="匯出"><svg class="icon c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col><col style="width:126px"><col style="width:120px"><col style="width:150px"><col style="width:100px"><col style="width:200px"><col style="width:100px"><col style="width:56px"></colgroup><thead><tr><th scope="col">姓名／車牌</th><th scope="col">類型</th><th scope="col">承攬商</th><th scope="col">施工單</th><th scope="col">查核時間</th><th scope="col">不可進場原因</th><th scope="col">查核人員</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>張志遠</td><td>人員</td><td>崇友電梯</td><td>CW-2026-0125</td><td>08:09</td><td>安全教育訓練未完成</td><td>王志強</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>XYZ-9988</td><td>車輛</td><td>—</td><td>—</td><td>08:11</td><td>未列於施工申請名冊</td><td>王志強</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>周家豪</td><td>人員</td><td>中興消防</td><td>CW-2026-0124</td><td>07:52</td><td>勞保已過期</td><td>李保全</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>郭子豪</td><td>人員</td><td>永豐營造</td><td>CW-2026-0128</td><td>08:26</td><td>未列於施工申請名冊</td><td>王志強</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>KLM-2468</td><td>車輛</td><td>永豐營造</td><td>CW-2026-0128</td><td>08:40</td><td>車輛保險已過期</td><td>李保全</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

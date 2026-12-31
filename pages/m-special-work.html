@@ -1,0 +1,50 @@
+<!-- 特殊作業設定（彈窗）（表單專區）（桌面） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>特殊作業設定</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button></header>
+<div class="dialog__body">
+  <div class="field"><span class="field__label"><i class="req">*</i>特殊作業</span><button type="button" class="control select" data-select="特殊作業" aria-haspopup="listbox"><span class="select__value">動火作業</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+  <div class="field"><span class="field__label"><i class="req">*</i>許可單範本</span><button type="button" class="control select" data-select="許可單範本" aria-haspopup="listbox"><span class="select__value">動火作業許可申請單 v3.2</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+  <div class="col gap-8">
+    <div class="row gap-8 ai-s">
+      <span class="text-14 fw-500 flex-1" style="color:#374151">作業前檢點項目（8 項）</span>
+      <span class="text-13 fw-500" style="color:#0284c7">＋ 新增項目</span>
+    </div>
+    <div class="col b-all bc-border-tertiary r-8">
+      <div class="item row gap-10 py-10 px-12 ai-s bb" style="border-color:#f3f4f6">
+        <span class="text-13 fw-500 flex-none" style="color:#9ca3af;width:16px">1</span>
+        <span class="text-13 flex-1" style="color:#1f2937">作業前清除 5 公尺內可燃物</span>
+        <span class="text-12" style="color:#dc2626">刪除</span>
+      </div>
+      <div class="item row gap-10 py-10 px-12 ai-s bb" style="border-color:#f3f4f6">
+        <span class="text-13 fw-500 flex-none" style="color:#9ca3af;width:16px">2</span>
+        <span class="text-13 flex-1" style="color:#1f2937">備妥 ABC 乾粉滅火器 2 具</span>
+        <span class="text-12" style="color:#dc2626">刪除</span>
+      </div>
+      <div class="item row gap-10 py-10 px-12 ai-s bb" style="border-color:#f3f4f6">
+        <span class="text-13 fw-500 flex-none" style="color:#9ca3af;width:16px">3</span>
+        <span class="text-13 flex-1" style="color:#1f2937">設置監火人員並全程在場</span>
+        <span class="text-12" style="color:#dc2626">刪除</span>
+      </div>
+      <div class="item row gap-10 py-10 px-12 ai-s bb" style="border-color:#f3f4f6">
+        <span class="text-13 fw-500 flex-none" style="color:#9ca3af;width:16px">4</span>
+        <span class="text-13 flex-1" style="color:#1f2937">確認灑水頭與偵煙器已防護</span>
+        <span class="text-12" style="color:#dc2626">刪除</span>
+      </div>
+      <div class="item row gap-10 py-10 px-12 ai-s bb" style="border-color:#f3f4f6">
+        <span class="text-13 fw-500 flex-none" style="color:#9ca3af;width:16px">5</span>
+        <span class="text-13 flex-1" style="color:#1f2937">作業後持續巡查 30 分鐘</span>
+        <span class="text-12" style="color:#dc2626">刪除</span>
+      </div>
+      <div class="item row gap-10 py-10 px-12 ai-s">
+        <span class="text-13 fw-500 flex-none" style="color:#9ca3af;width:16px"></span>
+        <span class="text-13 flex-1" style="color:#6b7280">⋯ 其餘 3 項</span>
+      </div>
+    </div>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-special-work-f-3"><span class="field__label"><i class="req">*</i>審核期限</span><span class="control"><input id="m-special-work-f-3" type="text" value="1"><span class="control__unit">工作天</span></span></label></div>
+    <div class="flex-1"><div class="field"><span class="field__label">巡查檢查表</span><button type="button" class="control select" data-select="巡查檢查表" aria-haspopup="listbox"><span class="select__value">動火作業巡查表（6 項）</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+  </div>
+  <label class="toggle-row" for="m-special-work-s-5"><span>須安衛人員在場</span><input type="checkbox" class="switch" id="m-special-work-s-5" checked></label>
+  <label class="toggle-row" for="m-special-work-s-6"><span>須設置監火人員</span><input type="checkbox" class="switch" id="m-special-work-s-6" checked></label>
+  <label class="toggle-row" for="m-special-work-s-7"><span>啟用此作業</span><input type="checkbox" class="switch" id="m-special-work-s-7" checked></label>
+</div>

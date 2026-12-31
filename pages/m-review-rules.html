@@ -1,0 +1,26 @@
+<!-- 申請與審核規則（彈窗）（施工審核與排程）（桌面） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>申請與審核規則</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="儲存設定">儲存設定</button></header>
+<div class="dialog__body">
+  <span class="text-14 fw-500" style="color:#111827">申請期限</span>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-review-rules-f-1"><span class="field__label"><i class="req">*</i>最晚提前申請</span><span class="control"><input id="m-review-rules-f-1" type="text" value="7"><span class="control__unit">工作天</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-review-rules-f-2"><span class="field__label"><i class="req">*</i>單次最長施工期間</span><span class="control"><input id="m-review-rules-f-2" type="text" value="90"><span class="control__unit">天</span></span></label></div>
+  </div>
+  <label class="toggle-row" for="m-review-rules-s-3"><span>允許緊急申請（須物業主管核准，不受提前天數限制）</span><input type="checkbox" class="switch" id="m-review-rules-s-3" checked></label>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">租戶確認</span>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-review-rules-f-4"><span class="field__label"><i class="req">*</i>確認期限</span><span class="control"><input id="m-review-rules-f-4" type="text" value="3"><span class="control__unit">工作天</span></span></label></div>
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>逾期處理</span><button type="button" class="control select" data-select="逾期處理" aria-haspopup="listbox"><span class="select__value">自動退回承攬商並通知</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+  </div>
+  <label class="toggle-row" for="m-review-rules-s-6"><span>期限前 1 個工作天再次提醒租戶</span><input type="checkbox" class="switch" id="m-review-rules-s-6" checked></label>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">物業審核</span>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>審核人指定方式</span><button type="button" class="control select" data-select="審核人指定方式" aria-haspopup="listbox"><span class="select__value">依棟別指定（A棟：張經理、B棟：林益凡）</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    <div class="flex-1"><label class="field" for="m-review-rules-f-8"><span class="field__label"><i class="req">*</i>補件期限</span><span class="control"><input id="m-review-rules-f-8" type="text" value="5"><span class="control__unit">工作天</span></span><small class="field__help">逾期未補件自動結案</small></label></div>
+  </div>
+  <label class="toggle-row" for="m-review-rules-s-9"><span>超過審核期限時通知物業主管</span><input type="checkbox" class="switch" id="m-review-rules-s-9" checked></label>
+</div>

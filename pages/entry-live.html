@@ -1,0 +1,30 @@
+<!-- 進場管制－即時在場（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab is-active" href="#entry-live" aria-current="page">即時在場</a><a class="tab" href="#entry-log">進出紀錄</a><a class="tab" href="#entry-exceptions">異常紀錄</a></nav></div>
+<div class="content">
+  <div class="section-head row gap-8 ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">在場人員與車輛統計</h2>
+    <button type="button" class="btn btn--text btn--subordinate" data-action="安全訓練設定"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-settings-01"/></svg>安全訓練設定</button>
+    <button type="button" class="btn btn--outlined btn--superior" data-action="緊急應變點名">緊急應變點名</button>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部（48）</button><button type="button" class="segmented__item" role="tab" aria-selected="false">人員（46）</button><button type="button" class="segmented__item" role="tab" aria-selected="false">車輛（2）</button><button type="button" class="segmented__item" role="tab" aria-selected="false">特殊作業中（7）</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col><col style="width:80px"><col style="width:120px"><col style="width:120px"><col style="width:140px"><col style="width:100px"><col style="width:150px"><col style="width:120px"><col style="width:56px"></colgroup><thead><tr><th scope="col">姓名／車牌</th><th scope="col">類型</th><th scope="col">承攬商</th><th scope="col">職務／車種</th><th scope="col">作業位置</th><th scope="col">進場時間</th><th scope="col">施工單</th><th scope="col">特殊作業</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>李大明</td><td>人員</td><td>崇友電梯</td><td>電梯技師</td><td>A棟 1F 機房</td><td>08:14</td><td>CW-2026-0125</td><td>高架作業</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>黃柏翰</td><td>人員</td><td>永豐營造</td><td>領班</td><td>B棟 3F-301</td><td>08:02</td><td>CW-2026-0128</td><td>動火作業</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>ABC-1234</td><td>車輛</td><td>永豐營造</td><td>小貨車</td><td>B1 卸貨區</td><td>08:15</td><td>CW-2026-0128</td><td>—</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>林育成</td><td>人員</td><td>永豐營造</td><td>木工</td><td>B棟 3F-301</td><td>08:05</td><td>CW-2026-0128</td><td>—</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>陳建宏</td><td>人員</td><td>宏達機電</td><td>電工</td><td>A棟 12F</td><td>08:12</td><td>CW-2026-0131</td><td>電氣作業</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>BDF-5678</td><td>車輛</td><td>永豐營造</td><td>吊卡車</td><td>B1 卸貨區</td><td>08:03</td><td>CW-2026-0128</td><td>吊掛作業</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>蔡明哲</td><td>人員</td><td>全興拆除</td><td>拆除工</td><td>A棟 15F</td><td>08:20</td><td>CW-2026-0118</td><td>高架作業</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>許文彬</td><td>人員</td><td>順發搬家</td><td>搬運工</td><td>B棟 6F</td><td>08:31</td><td>CW-2026-0121</td><td>—</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>劉俊傑</td><td>人員</td><td>士林電機</td><td>電工</td><td>A棟 7F</td><td>08:45</td><td>CW-2026-0120</td><td>電氣作業</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

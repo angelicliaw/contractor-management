@@ -1,0 +1,74 @@
+<!-- 編輯人員（申請端）（RWD） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <h1 class="text-24 fw-700 lh-32 c-text-primary">編輯人員｜王建國</h1>
+      <span class="flex-1"></span>
+      <button type="button" class="btn btn--text btn--danger" data-action="停用人員">停用人員</button>
+      <button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">基本資料</h2>
+      <div class="alert alert--warning alert--stack"><svg class="icon icon-20 c-status-warning" aria-hidden="true"><use href="#i-error"/></svg><div><strong>勞保即將到期</strong><span>勞保／職災保險將於 2026-12-31 到期，請更新有效期限並重新上傳投保證明，逾期將無法入場。</span></div></div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="v-person-edit-f-1"><span class="field__label"><i class="req">*</i>所屬公司</span><span class="control control--plain"><input id="v-person-edit-f-1" type="text" value="永豐營造股份有限公司" readonly></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>職工別</span><button type="button" class="control select" data-select="職工別" aria-haspopup="listbox"><span class="select__value">拆除技術工</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="v-person-edit-f-3"><span class="field__label"><i class="req">*</i>姓名</span><span class="control"><input id="v-person-edit-f-3" type="text" value="王建國"></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>國籍</span><button type="button" class="control select" data-select="國籍" aria-haspopup="listbox"><span class="select__value">本國籍</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="v-person-edit-f-5"><span class="field__label"><i class="req">*</i>身分證字號／護照號碼</span><span class="control"><input id="v-person-edit-f-5" type="text" value="H120987654"></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>出生日期</span><button type="button" class="control range range--single" data-range="date" data-start="1979.08.21"><span>1979.08.21</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="v-person-edit-f-7"><span class="field__label"><i class="req">*</i>手機</span><span class="control"><input id="v-person-edit-f-7" type="text" value="0935-221-908"></span></label></div>
+        <div class="flex-1"><label class="field" for="v-person-edit-f-8"><span class="field__label">血型</span><span class="control"><input id="v-person-edit-f-8" type="text" value="A"></span></label></div>
+      </div>
+      <label class="field" for="v-person-edit-f-9"><span class="field__label">聯絡地址</span><span class="control"><input id="v-person-edit-f-9" type="text" value="新北市三重區重新路三段 50 號"></span></label>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="v-person-edit-f-10"><span class="field__label">緊急聯絡人</span><span class="control"><input id="v-person-edit-f-10" type="text" value="王淑芬"></span></label></div>
+        <div class="flex-1"><label class="field" for="v-person-edit-f-11"><span class="field__label">緊急聯絡人手機</span><span class="control"><input id="v-person-edit-f-11" type="text" value="0918-765-432"></span></label></div>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">勞保與職災保險</h2>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>勞保／職災保險投保日期</span><button type="button" class="control range range--single" data-range="date" data-start="2022.01.03"><span>2022.01.03</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2026.12.31"><span>2026.12.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+    </div>
+    <div class="field files"><span class="field__label"><i class="req">*</i>投保證明</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">勞保投保證明_王建國.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">證件與照片</h2>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>身分證正面</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">身分證正面.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>身分證反面</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">身分證反面.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>正面清晰照片</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">大頭照.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">教育訓練與證照</h2>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>一般安全衛生教育訓練紀錄</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">一般安衛訓練_2026.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>發證日期</span><button type="button" class="control range range--single" data-range="date" data-start="2026.03.31"><span>2026.03.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label">有效期限（系統計算）</span><button type="button" class="control control--disabled range range--single" data-range="date" data-start="2029.03.31" disabled><span>2029.03.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label">作業主管教育訓練紀錄（選填）</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>發證日期</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><label class="field" for="v-person-edit-f-17"><span class="field__label">有效期限（系統計算）</span><span class="control control--disabled"><input id="v-person-edit-f-17" type="text" value="依發證日起算 3 年" readonly></span></label></div>
+      </div>
+      <div class="field files"><span class="field__label">特殊作業證照（選填）</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+    </div>
+  </section>
+</div>

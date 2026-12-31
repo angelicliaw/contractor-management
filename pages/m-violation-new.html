@@ -1,0 +1,29 @@
+<!-- 新增違規紀錄（物業端 & 安衛人員）（桌面＋手機） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>新增違規</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="送出">送出</button></header>
+<div class="dialog__body" style="gap:28px">
+  <div class="col gap-16">
+    <h2 class="section-title">違規資訊</h2>
+    <div class="field"><span class="field__label"><i class="req">*</i>施工單</span><button type="button" class="control select" data-select="施工單" aria-haspopup="listbox"><span class="select__value">CW-2026-0128｜永豐營造｜B棟 3F-301</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label">來源巡查</span><button type="button" class="control select" data-select="來源巡查" aria-haspopup="listbox"><span class="select__value">IR-1215-01（12-15 動火巡查）</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="flex-1"><label class="field" for="m-violation-new-f-3"><span class="field__label"><i class="req">*</i>發生時間</span><span class="control"><input id="m-violation-new-f-3" type="text" value="2026-12-15 09:20"></span></label></div>
+    </div>
+    <label class="field" for="m-violation-new-f-4"><span class="field__label"><i class="req">*</i>發生位置</span><span class="control"><input id="m-violation-new-f-4" type="text" value="B棟 3F-301 東側窗邊"></span></label>
+  </div>
+  <div class="col gap-16">
+    <h2 class="section-title">違規內容</h2>
+    <div class="field"><span class="field__label"><i class="req">*</i>違規類型</span><button type="button" class="control select" data-select="違規類型" aria-haspopup="listbox"><span class="select__value">高處作業未佩掛安全帶</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><fieldset class="field choices"><legend class="field__label"><i class="req">*</i>違規等級</legend><div class="choices__row"><label class="choice"><input type="radio" id="m-violation-new-c-7" name="m-violation-new-g-6" value="輕微"><span>輕微</span></label><label class="choice"><input type="radio" id="m-violation-new-c-8" name="m-violation-new-g-6" value="一般" checked><span>一般</span></label><label class="choice"><input type="radio" id="m-violation-new-c-9" name="m-violation-new-g-6" value="重大"><span>重大</span></label></div></fieldset></div>
+      <div class="flex-1"><label class="field" for="m-violation-new-f-10"><span class="field__label"><i class="req">*</i>記點（依違規類型帶出）</span><span class="control"><input id="m-violation-new-f-10" type="text" value="2 點"></span></label></div>
+    </div>
+    <label class="field" for="m-violation-new-f-11"><span class="field__label">違規說明</span><span class="control control--area"><textarea id="m-violation-new-f-11">巡查時發現 1 名作業人員於窗邊 2.5 公尺高處作業未佩掛安全帶，已當場要求停止作業並改善。</textarea></span></label>
+    <div class="field"><span class="field__label">現場照片</span><div class="row gap-8 uploads"><span class="photo"></span><button type="button" class="photo photo--add" data-upload="image" aria-label="新增照片">＋</button></div></div>
+  </div>
+  <div class="col gap-16">
+    <h2 class="section-title">處置方式</h2>
+    <fieldset class="field choices"><legend class="field__label"><i class="req">*</i>處置</legend><div class="choices__row"><label class="choice"><input type="radio" id="m-violation-new-c-13" name="m-violation-new-g-12" value="書面警告"><span>書面警告</span></label><label class="choice"><input type="radio" id="m-violation-new-c-14" name="m-violation-new-g-12" value="限期改善" checked><span>限期改善</span></label><label class="choice"><input type="radio" id="m-violation-new-c-15" name="m-violation-new-g-12" value="立即停工"><span>立即停工</span></label></div></fieldset>
+    <label class="field" for="m-violation-new-f-16"><span class="field__label"><i class="req">*</i>改善期限</span><span class="control"><input id="m-violation-new-f-16" type="text" value="2026-12-16 17:00"></span></label>
+    <fieldset class="field choices"><legend class="field__label"><i class="req">*</i>通知對象</legend><div class="choices__row"><label class="choice"><input type="checkbox" id="m-violation-new-c-18" name="m-violation-new-g-17" value="承攬商負責人 陳志明" checked><span>承攬商負責人 陳志明</span></label><label class="choice"><input type="checkbox" id="m-violation-new-c-19" name="m-violation-new-g-17" value="申請人 王小美（富邦人壽）" checked><span>申請人 王小美（富邦人壽）</span></label></div></fieldset>
+  </div>
+</div>

@@ -1,0 +1,51 @@
+<!-- 承攬商詳情－違規與記點（物業端）（桌面） -->
+<div class="content">
+  <header class="card-head card-head--fixed col gap-12 pt-24 px-24 bb bc-border-tertiary">
+    <div class="row gap-8 ai-c" style="min-height:68px">
+      <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon c-text-primary" aria-hidden="true"><use href="#i-arrow-left-line"/></svg></button>
+      <div class="row gap-12 ai-c flex-1">
+        <h1 class="text-24 fw-700 lh-32 c-text-primary">全興拆除有限公司</h1>
+        <span class="tag tag--success">正常</span>
+      </div>
+      <button type="button" class="btn btn--text btn--danger" data-action="停權">停權</button>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="編輯可施工地點">編輯可施工地點</button>
+    </div>
+    <nav class="tabs"><a class="tab" href="#contractor-info">基本資料與資格</a><a class="tab" href="#contractor-roster">名冊</a><a class="tab" href="#contractor-works">施工紀錄</a><a class="tab is-active" href="#contractor-violations" aria-current="page">違規與記點</a></nav>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">記點摘要</h2>
+      <div class="alert alert--warning"><svg class="icon c-status-warning" aria-hidden="true"><use href="#i-error"/></svg><div><strong>已達暫停受理門檻</strong><span>12 個月內累計 11 點，已達 10 點暫停受理門檻，暫停受理新的施工申請。</span></div></div>
+      <div class="col py-8 pl-20 bg-surface-background r-8">
+        <dl class="dl">
+          <div class="dl__row dl__row--lined"><dt>累計記點</dt><dd>11 點（近 12 個月）</dd></div>
+          <div class="dl__row dl__row--lined"><dt>暫停受理門檻</dt><dd>10 點（已達）｜停權 15 點</dd></div>
+          <div class="dl__row dl__row--lined"><dt>違規次數</dt><dd>6 次（重大 2、一般 2、輕微 2）</dd></div>
+          <div class="dl__row dl__row--lined"><dt>停工次數</dt><dd>1 次（ST-1214-01）</dd></div>
+        </dl>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">違規紀錄</h2>
+    <section class="col gap-16 r-12">
+      <div class="toolbar row jc-e ai-s">
+        <div class="filters row ai-c flex-1">
+          <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">未結案</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已結案</button></div>
+        </div>
+      </div>
+      <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+        <div class="table-scroll"><table class="table" style="min-width:1104px"><colgroup><col style="width:130px"><col style="width:120px"><col style="width:130px"><col><col style="width:80px"><col style="width:70px"><col style="width:100px"><col style="width:56px"></colgroup><thead><tr><th scope="col">違規編號</th><th scope="col">發生時間</th><th scope="col">施工單</th><th scope="col">違規類型</th><th scope="col">等級</th><th scope="col">記點</th><th scope="col">狀態</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+            <tbody>
+              <tr><td>VI-1214-02</td><td>2026-12-14</td><td>CW-2026-0118</td><td>開口未設護欄</td><td><span class="tag tag--error">重大</span></td><td>4</td><td><span class="tag tag--warning">待改善</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+              <tr><td>VI-1120-01</td><td>2026-11-20</td><td>CW-2026-0118</td><td>高處作業未佩掛安全帶</td><td><span class="tag tag--warning">一般</span></td><td>2</td><td><span class="tag tag--success">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+              <tr><td>VI-1018-03</td><td>2026-10-18</td><td>CW-2026-0094</td><td>動火作業未備滅火器</td><td><span class="tag tag--error">重大</span></td><td>4</td><td><span class="tag tag--success">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+              <tr><td>VI-0815-02</td><td>2026-08-15</td><td>CW-2026-0071</td><td>未戴安全帽</td><td><span class="tag tag--warning">一般</span></td><td>1</td><td><span class="tag tag--success">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+              <tr><td>VI-0603-01</td><td>2026-06-03</td><td>CW-2026-0052</td><td>材料占用逃生通道</td><td><span class="tag tag--progress">輕微</span></td><td>0</td><td><span class="tag tag--success">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+              <tr><td>VI-0415-01</td><td>2026-04-15</td><td>CW-2026-0033</td><td>作業後未清潔</td><td><span class="tag tag--progress">輕微</span></td><td>0</td><td><span class="tag tag--success">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+            </tbody></table></div>
+        <div class="pagination"></div>
+      </div>
+    </section>
+  </section>
+</div>

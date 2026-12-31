@@ -1,0 +1,85 @@
+<!-- 報表與稽核－進場紀錄報表（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#report-overview">報表總覽</a><a class="tab is-active" href="#report-entry" aria-current="page">進場紀錄報表</a><a class="tab" href="#report-safety">承攬商安全績效</a><a class="tab" href="#report-audit">稽核資料包</a><a class="tab" href="#report-log">操作紀錄</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">進場紀錄報表</h2>
+    <button type="button" class="btn btn--outlined btn--superior" data-action="匯出報表"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-download"/></svg>匯出報表</button>
+  </div>
+  <div class="row gap-16 ai-s">
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-none as-st" style="width:235px">
+      <span class="text-13" style="color:#6b7280">進場人次</span>
+      <p class="text-26 fw-600" style="color:#111827">1,284</p>
+      <span class="text-12" style="color:#6b7280">本月 12/01–12/16</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-none as-st" style="width:235px">
+      <span class="text-13" style="color:#6b7280">允許進場</span>
+      <p class="text-26 fw-600" style="color:#111827">1,247</p>
+      <span class="text-12" style="color:#059669">97.1%</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-none as-st" style="width:235px">
+      <span class="text-13" style="color:#6b7280">拒絕進場</span>
+      <p class="text-26 fw-600" style="color:#111827">37</p>
+      <span class="text-12" style="color:#dc2626">2.9%｜較上月 −0.6%</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">拒絕原因分布</span>
+      <div class="row gap-8 ai-c">
+        <span class="text-12 flex-none" style="color:#374151;width:120px">危害告知訓練過期</span>
+        <div class="rel r-3 flex-1" style="background:#f3f4f6">
+          <div class="r-3" style="background:#f87171;position:absolute;left:0px;top:0px;width:190px;height:8px"></div>
+        </div>
+        <span class="text-12 fw-500 ta-r flex-none" style="color:#111827;width:20px">15</span>
+      </div>
+      <div class="row gap-8 ai-c">
+        <span class="text-12 flex-none" style="color:#374151;width:120px">未登錄於人員名冊</span>
+        <div class="rel r-3 flex-1" style="background:#f3f4f6">
+          <div class="r-3" style="background:#f87171;position:absolute;left:0px;top:0px;width:114px;height:8px"></div>
+        </div>
+        <span class="text-12 fw-500 ta-r flex-none" style="color:#111827;width:20px">9</span>
+      </div>
+      <div class="row gap-8 ai-c">
+        <span class="text-12 flex-none" style="color:#374151;width:120px">證件與名冊不符</span>
+        <div class="rel r-3 flex-1" style="background:#f3f4f6">
+          <div class="r-3" style="background:#f87171;position:absolute;left:0px;top:0px;width:76px;height:8px"></div>
+        </div>
+        <span class="text-12 fw-500 ta-r flex-none" style="color:#111827;width:20px">6</span>
+      </div>
+      <div class="row gap-8 ai-c">
+        <span class="text-12 flex-none" style="color:#374151;width:120px">非核准施工時段</span>
+        <div class="rel r-3 flex-1" style="background:#f3f4f6">
+          <div class="r-3" style="background:#f87171;position:absolute;left:0px;top:0px;width:63px;height:8px"></div>
+        </div>
+        <span class="text-12 fw-500 ta-r flex-none" style="color:#111827;width:20px">5</span>
+      </div>
+      <div class="row gap-8 ai-c">
+        <span class="text-12 flex-none" style="color:#374151;width:120px">未配戴安全裝備</span>
+        <div class="rel r-3 flex-1" style="background:#f3f4f6">
+          <div class="r-3" style="background:#f87171;position:absolute;left:0px;top:0px;width:25px;height:8px"></div>
+        </div>
+        <span class="text-12 fw-500 ta-r flex-none" style="color:#111827;width:20px">2</span>
+      </div>
+    </div>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">允許進場</button><button type="button" class="segmented__item" role="tab" aria-selected="false">拒絕進場</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部棟別" aria-haspopup="listbox"><span class="select__value">全部棟別</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部承攬商" aria-haspopup="listbox"><span class="select__value">全部承攬商</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:240px"><button type="button" class="control control--outlined range" data-range="date" data-start="2026.12.01" data-end="2026.12.16"><span>2026.12.01</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.16</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:140px"><col style="width:132px"><col style="width:110px"><col style="width:90px"><col style="width:110px"><col style="width:80px"><col style="width:90px"><col><col style="width:200px"><col style="width:56px"></colgroup><thead><tr><th scope="col">時間</th><th scope="col">施工單</th><th scope="col">承攬商</th><th scope="col">姓名</th><th scope="col">職工別</th><th scope="col">進／離場</th><th scope="col">結果</th><th scope="col">拒絕原因</th><th scope="col">查驗人員</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>12-16 07:52</td><td>CW-2026-0128</td><td>永豐營造</td><td>張志明</td><td>工地主任</td><td>進場</td><td><span class="tag tag--success">允許</span></td><td>—</td><td>劉建宏（B1 警衛室）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 07:55</td><td>CW-2026-0128</td><td>永豐營造</td><td>李明哲</td><td>電焊技術工</td><td>進場</td><td><span class="tag tag--success">允許</span></td><td>—</td><td>劉建宏（B1 警衛室）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 08:03</td><td>CW-2026-0124</td><td>中興消防</td><td>吳承翰</td><td>消防技術員</td><td>進場</td><td><span class="tag tag--success">允許</span></td><td>—</td><td>劉建宏（B1 警衛室）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 08:06</td><td>CW-2026-0124</td><td>中興消防</td><td>林志偉</td><td>一般工</td><td>進場</td><td><span class="tag tag--error">拒絕</span></td><td>未登錄於人員名冊</td><td>劉建宏（B1 警衛室）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 08:10</td><td>CW-2026-0125</td><td>崇友電梯</td><td>許文彬</td><td>電梯技術員</td><td>進場</td><td><span class="tag tag--success">允許</span></td><td>—</td><td>蘇怡婷（A棟 1F）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 08:12</td><td>CW-2026-0125</td><td>崇友電梯</td><td>蔡宗翰</td><td>一般工</td><td>進場</td><td><span class="tag tag--error">拒絕</span></td><td>危害告知訓練過期</td><td>蘇怡婷（A棟 1F）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 12:05</td><td>CW-2026-0128</td><td>永豐營造</td><td>李明哲</td><td>電焊技術工</td><td>離場</td><td><span class="tag tag--success">允許</span></td><td>—</td><td>劉建宏（B1 警衛室）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 17:02</td><td>CW-2026-0124</td><td>中興消防</td><td>吳承翰</td><td>消防技術員</td><td>離場</td><td><span class="tag tag--success">允許</span></td><td>—</td><td>蘇怡婷（A棟 1F）</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

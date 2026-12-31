@@ -1,0 +1,193 @@
+<!-- 新增施工申請（物業端）（RWD） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col gap-20 p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <h1 class="text-24 fw-700 lh-32 c-text-primary">新增施工申請</h1>
+      <span class="flex-1"></span>
+      <div class="row ai-c gap-8"><progress class="progress" max="100" value="75"></progress><span class="text-12 lh-16 c-text-secondary">75%</span></div>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="暫存">暫存</button>
+      <button type="button" class="btn btn--filled btn--superior" data-action="送出申請">送出申請</button>
+    </div>
+    <div class="row gap-8 ai-s">
+      <div class="prereq row gap-6 py-10 px-12 ai-c bg-status-success-light r-8 flex-none" style="width:245px">
+        <svg class="icon icon-16 c-status-success" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>
+        <span class="text-12 lh-16 c-status-success">承攬商資格文件</span>
+      </div>
+      <div class="prereq row gap-6 py-10 px-12 ai-c bg-status-success-light r-8 flex-none" style="width:245px">
+        <svg class="icon icon-16 c-status-success" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>
+        <span class="text-12 lh-16 c-status-success">安全衛生同意書</span>
+      </div>
+      <div class="prereq row gap-6 py-10 px-12 ai-c bg-surface-primary b-all bc-border-primary r-8 flex-1">
+        <svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-license-draft"/></svg>
+        <span class="text-12 lh-16 c-text-primary">危害告知</span>
+        <span class="text-12 lh-16 c-text-theme">前往下載</span>
+      </div>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">發包單位資訊</h2>
+      <div class="field"><span class="field__label"><i class="req">*</i>發包單位</span><button type="button" class="control control--disabled select" data-select="發包單位" aria-haspopup="listbox" disabled><span class="select__value">物業自行發包｜物業管理中心</span><svg class="icon icon-20 c-text-disabled" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="application-new-f-2"><span class="field__label"><i class="req">*</i>聯絡人</span><span class="control"><input id="application-new-f-2" type="text" value="林益凡（物業承辦）"></span></label></div>
+        <div class="flex-1"><label class="field" for="application-new-f-3"><span class="field__label"><i class="req">*</i>聯絡電話</span><span class="control"><input id="application-new-f-3" type="text" value="02-2345-6789"></span></label></div>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">施工廠商資訊</h2>
+    <fieldset class="field choices"><legend class="field__label"><i class="req">*</i>承攬角色</legend><div class="choices__row"><label class="choice"><input type="radio" id="application-new-c-5" name="application-new-g-4" value="承攬"><span>承攬</span></label><label class="choice"><input type="radio" id="application-new-c-6" name="application-new-g-4" value="再承攬" checked><span>再承攬</span></label></div></fieldset>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>承攬商</span><button type="button" class="control select" data-select="承攬商" aria-haspopup="listbox"><span class="select__value">士林電機股份有限公司</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>上包（再承攬時填寫）</span><button type="button" class="control select" data-select="上包（再承攬時填寫）" aria-haspopup="listbox"><span class="select__value">士林電機有限公司</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    </div>
+    <span class="text-12 lh-18" style="color:#737885">已停權或資格文件過期的承攬商不會出現在選單中。</span>
+    <button type="button" class="btn btn--text btn--superior btn--sm" data-action="邀請新承攬商註冊"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-add-line"/></svg>邀請新承攬商註冊</button>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>施工負責人</span><button type="button" class="control select" data-select="施工負責人" aria-haspopup="listbox"><span class="select__value">黃俊宏</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>安全衛生管理人</span><button type="button" class="control select" data-select="安全衛生管理人" aria-haspopup="listbox"><span class="select__value">李小芬</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">施工基本資訊</h2>
+    <label class="field" for="application-new-f-11"><span class="field__label"><i class="req">*</i>工程名稱</span><span class="control"><input id="application-new-f-11" type="text" value="公共區域照明更新"></span></label>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>施工類型</span><button type="button" class="control select" data-select="施工類型" aria-haspopup="listbox"><span class="select__value">設備汰換</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>施工性質</span><button type="button" class="control select" data-select="施工性質" aria-haspopup="listbox"><span class="select__value">一次性</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    </div>
+    <div class="field"><span class="field__label"><i class="req">*</i>施工位置（可多選）</span><div class="control control--chips" data-multi="施工位置（可多選）"><span class="chip">B棟 3F-301<button type="button" class="chip__x" aria-label="移除"><svg class="icon icon-16" aria-hidden="true"><use href="#i-close-line"/></svg></button></span><span class="chip">B棟 3F-302<button type="button" class="chip__x" aria-label="移除"><svg class="icon icon-16" aria-hidden="true"><use href="#i-close-line"/></svg></button></span><button type="button" class="chip-add" aria-haspopup="listbox" aria-label="新增施工位置（可多選）">＋</button></div></div>
+    <div class="field"><span class="field__label"><i class="req">*</i>施工期間</span><button type="button" class="control range" data-range="date" data-start="2026.12.20" data-end="2026.12.22"><span>2026.12.20</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.22</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    <div class="row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="application-new-f-16"><span class="field__label"><i class="req">*</i>每日開始時間</span><span class="control"><input id="application-new-f-16" type="text" value="08:00"></span></label></div>
+      <div class="flex-1"><label class="field" for="application-new-f-17"><span class="field__label"><i class="req">*</i>每日結束時間</span><span class="control"><input id="application-new-f-17" type="text" value="17:00"></span></label></div>
+    </div>
+    <label class="field" for="application-new-f-18"><span class="field__label">施工內容說明</span><span class="control control--area"><textarea id="application-new-f-18">更換大廳與電梯廳 LED 崁燈 48 盞，並重新配置照明控制迴路。</textarea></span></label>
+    <div class="row gap-16 ai-s">
+      <div class="flex-1"><fieldset class="field choices"><legend class="field__label"><i class="req">*</i>是否需申請審查許可</legend><div class="choices__row"><label class="choice"><input type="radio" id="application-new-c-20" name="application-new-g-19" value="需要"><span>需要</span></label><label class="choice"><input type="radio" id="application-new-c-21" name="application-new-g-19" value="不需要" checked><span>不需要</span></label></div></fieldset></div>
+      <div class="flex-1"><label class="field" for="application-new-f-22"><span class="field__label"><i class="req">*</i>許可證號</span><span class="control"><input id="application-new-f-22" type="text" value="—（免審查）"></span></label></div>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">本案作業項目</h2>
+    <p class="text-12 lh-16 c-text-tertiary">每個作業項目需附作業說明文件與負責人證照；特殊作業請至「表單專區」下載對應許可單，填寫後於施工文件上傳。</p>
+    <div class="work-item col gap-12 p-16 b-all bc-border-primary r-8">
+      <div class="row jc-sb ai-c"><span class="text-12 fw-600 lh-16 c-text-primary flex-1">作業項目 1</span><button type="button" class="icon-btn icon-btn--sm" data-remove-item aria-label="刪除"><svg class="icon icon-20 c-status-error" aria-hidden="true"><use href="#i-delete-02"/></svg></button></div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>作業性質</span><button type="button" class="control select" data-select="作業性質" aria-haspopup="listbox"><span class="select__value">動火作業</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>工作項目</span><button type="button" class="control select" data-select="工作項目" aria-haspopup="listbox"><span class="select__value">電焊</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><div class="field files"><span class="field__label"><i class="req">*</i>作業說明文件</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">動火作業說明.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div></div>
+        <div class="flex-1"><div class="field files"><span class="field__label"><i class="req">*</i>作業負責人證照</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">電焊技術士_黃柏翰.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div></div>
+      </div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">證照發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2025.07.01"><span>2025.07.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>證照有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2028.06.30"><span>2028.06.30</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+    </div>
+    <div class="work-item col gap-12 p-16 b-all bc-border-primary r-8">
+      <div class="row jc-sb ai-c"><span class="text-12 fw-600 lh-16 c-text-primary flex-1">作業項目 2</span><button type="button" class="icon-btn icon-btn--sm" data-remove-item aria-label="刪除"><svg class="icon icon-20 c-status-error" aria-hidden="true"><use href="#i-delete-02"/></svg></button></div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>作業性質</span><button type="button" class="control select" data-select="作業性質" aria-haspopup="listbox"><span class="select__value">高架作業</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>工作項目</span><button type="button" class="control select" data-select="工作項目" aria-haspopup="listbox"><span class="select__value">施工架組立</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><div class="field files"><span class="field__label"><i class="req">*</i>作業說明文件</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">施工架計畫.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div></div>
+        <div class="flex-1"><div class="field files"><span class="field__label"><i class="req">*</i>作業負責人證照</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">施工架作業主管_陳志明.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div></div>
+      </div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">證照發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2024.10.01"><span>2024.10.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>證照有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.09.30"><span>2027.09.30</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+    </div>
+    <div class="work-item col gap-12 p-16 b-all bc-border-primary r-8">
+      <div class="row jc-sb ai-c"><span class="text-12 fw-600 lh-16 c-text-primary flex-1">作業項目 3</span><button type="button" class="icon-btn icon-btn--sm" data-remove-item aria-label="刪除"><svg class="icon icon-20 c-status-error" aria-hidden="true"><use href="#i-delete-02"/></svg></button></div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>作業性質</span><button type="button" class="control select" data-select="作業性質" aria-haspopup="listbox"><span class="select__value">電氣作業</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>工作項目</span><button type="button" class="control select" data-select="工作項目" aria-haspopup="listbox"><span class="select__value">配電盤更換</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><div class="field files"><span class="field__label"><i class="req">*</i>作業說明文件</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div></div>
+        <div class="flex-1"><div class="field files"><span class="field__label"><i class="req">*</i>作業負責人證照</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div></div>
+      </div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">證照發證日期（選填）</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>證照有效期限</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button><small class="field__help">須於施工期間內有效</small></div></div>
+      </div>
+    </div>
+    <button type="button" class="btn btn--text btn--superior btn--sm" data-action="新增作業項目"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-add-line"/></svg>新增作業項目</button>
+    <div class="col py-8 pl-20 bg-surface-background r-8">
+      <dl class="dl">
+        <div class="dl__row dl__row--lined"><dt>需下載填寫</dt><dd>動火作業許可單、高架作業許可單</dd></div>
+        <div class="dl__row dl__row--lined"><dt>核發方式</dt><dd>逐次申請，開工前由安衛人員現場確認</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">施工文件上傳</h2>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>施工計畫書</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">施工計畫書_v2.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>風險評估表</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">風險評估表.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>工具設備點檢表</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>保險證明</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">保險起日</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>保險迄日（有效期限）</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button><small class="field__help">須涵蓋本次施工期間，否則無法送出</small></div></div>
+      </div>
+      <div class="field files"><span class="field__label">其他附件</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">現場照片.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">入場施工人員</h2>
+    <p class="text-12 lh-16 c-text-tertiary">從施工人員名冊勾選本次入場人員；勞保、安全訓練或證照不符者無法勾選。</p>
+    <div class="roster-list col b-all bc-border-primary r-8">
+      <div class="roster is-open"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-37" checked aria-label="選取 陳志明"><div class="roster__info"><strong>陳志明</strong><span>現場負責人 · 士林電機</span></div><div class="roster__quals"><span class="qual">勞保<span class="tag tag--success">有效</span></span><span class="qual">訓練<span class="tag tag--success">有效</span></span><span class="qual">證照<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div><div class="roster__detail"><div class="dl__row"><dt>身分證／居留證號</dt><dd>A123***789</dd></div><div class="dl__row"><dt>國籍</dt><dd>本國籍</dd></div><div class="row gap-16"><button type="button" class="link" data-attachment><svg class="icon icon-14 c-text-theme" aria-hidden="true"><use href="#i-link-04"/></svg>身分證正面</button><button type="button" class="link" data-attachment><svg class="icon icon-14 c-text-theme" aria-hidden="true"><use href="#i-link-04"/></svg>身分證反面</button><button type="button" class="link" data-attachment><svg class="icon icon-14 c-text-theme" aria-hidden="true"><use href="#i-link-04"/></svg>勞保證明</button><button type="button" class="link" data-attachment><svg class="icon icon-14 c-text-theme" aria-hidden="true"><use href="#i-link-04"/></svg>證照</button></div></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-38" checked aria-label="選取 林小華"><div class="roster__info"><strong>林小華</strong><span>安衛管理員 · 士林電機</span></div><div class="roster__quals"><span class="qual">勞保<span class="tag tag--success">有效</span></span><span class="qual">訓練<span class="tag tag--success">有效</span></span><span class="qual">證照<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-39" checked aria-label="選取 黃柏翰"><div class="roster__info"><strong>黃柏翰</strong><span>焊工 · 士林電機</span></div><div class="roster__quals"><span class="qual">勞保<span class="tag tag--success">有效</span></span><span class="qual">訓練<span class="tag tag--warning">即將到期</span></span><span class="qual">證照<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-40" checked aria-label="選取 Monglo Lu"><div class="roster__info"><strong>Monglo Lu</strong><span>機械工 · 士林電機（泰國）</span></div><div class="roster__quals"><span class="qual">勞保<span class="tag tag--success">有效</span></span><span class="qual">訓練<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-41" checked aria-label="選取 林育成"><div class="roster__info"><strong>林育成</strong><span>木工 · 士林電機</span></div><div class="roster__quals"><span class="qual">勞保<span class="tag tag--success">有效</span></span><span class="qual">訓練<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-42" disabled aria-label="選取 何芸芸"><div class="roster__info"><strong>何芸芸</strong><span>機械工 · 士林電機</span></div><div class="roster__quals"><span class="qual">勞保<span class="tag tag--error">已過期</span></span><span class="qual">訓練<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    </div>
+    <div class="row ai-c">
+      <span class="text-12 lh-16 c-text-secondary flex-1">已選 5 人｜1 人勞保已過期，無法勾選</span>
+      <button type="button" class="btn btn--text btn--superior btn--sm" data-action="前往名冊新增"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-add-line"/></svg>前往名冊新增</button>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">入場車輛</h2>
+    <span class="text-12 lh-16 c-text-tertiary">從車輛名冊勾選本次入場車輛。</span>
+    <div class="roster-list col b-all bc-border-primary r-8">
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-43" checked aria-label="選取 ABC-1234"><div class="roster__info"><strong>ABC-1234</strong><span>小貨車 · 駕駛 陳志明</span></div><div class="roster__quals"><span class="qual">保險<span class="tag tag--success">有效</span></span><span class="qual">檢驗<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-44" checked aria-label="選取 BDF-5678"><div class="roster__info"><strong>BDF-5678</strong><span>吊卡車 · 駕駛 黃柏翰</span></div><div class="roster__quals"><span class="qual">保險<span class="tag tag--success">有效</span></span><span class="qual">檢驗<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-45" aria-label="選取 KLM-2468"><div class="roster__info"><strong>KLM-2468</strong><span>廂型車 · 駕駛 林育成</span></div><div class="roster__quals"><span class="qual">保險<span class="tag tag--warning">即將到期</span></span><span class="qual">檢驗<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    </div>
+    <div class="row ai-c">
+      <span class="text-12 lh-16 c-text-secondary flex-1">已選 2 輛</span>
+      <button type="button" class="btn btn--text btn--superior btn--sm" data-action="前往名冊新增"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-add-line"/></svg>前往名冊新增</button>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">入場重型機具</h2>
+    <p class="text-12 lh-16 c-text-tertiary">從機具名冊勾選本次入場機具；合格證須於施工期間內有效。</p>
+    <div class="roster-list col b-all bc-border-primary r-8">
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-46" checked aria-label="選取 移動式起重機"><div class="roster__info"><strong>移動式起重機</strong><span>CR-0012 · 操作 黃柏翰</span></div><div class="roster__quals"><span class="qual">合格證<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-47" checked aria-label="選取 發電機"><div class="roster__info"><strong>發電機</strong><span>GE-0308 · 操作 林育成</span></div><div class="roster__quals"><span class="qual">合格證<span class="tag tag--success">有效</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      <div class="roster"><div class="roster__row"><input type="checkbox" class="check" id="application-new-r-48" aria-label="選取 高空作業車"><div class="roster__info"><strong>高空作業車</strong><span>AW-0115 · 操作 陳志明</span></div><div class="roster__quals"><span class="qual">合格證<span class="tag tag--warning">即將到期</span></span></div><button type="button" class="icon-btn icon-btn--sm roster__toggle" aria-label="展開明細"><svg class="icon icon-16 c-text-tertiary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    </div>
+    <div class="row ai-c">
+      <span class="text-12 lh-16 c-text-secondary flex-1">已選 2 台</span>
+      <button type="button" class="btn btn--text btn--superior btn--sm" data-action="前往名冊新增"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-add-line"/></svg>前往名冊新增</button>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">施工規範與保證金</h2>
+    <fieldset class="field choices"><div class="choices__row"><label class="choice"><input type="checkbox" id="application-new-c-50" name="application-new-g-49" value="我已閱讀並同意《大樓施工規範》" checked><span>我已閱讀並同意《大樓施工規範》</span></label></div></fieldset>
+    <div class="col py-8 pl-20 bg-surface-background r-8">
+      <dl class="dl">
+        <div class="dl__row dl__row--lined"><dt>計算方式</dt><dd>室內裝修 300 元／坪 × 100 坪</dd></div>
+        <div class="dl__row dl__row--lined"><dt>應繳保證金</dt><dd>NT$ 30,000</dd></div>
+        <div class="dl__row dl__row--lined"><dt>繳納方式</dt><dd>核准後於「財務帳目」繳納</dd></div>
+      </dl>
+    </div>
+  </section>
+</div>

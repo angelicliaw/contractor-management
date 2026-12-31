@@ -1,0 +1,72 @@
+<!-- 註冊（承攬商）（RWD） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <h1 class="text-24 fw-700 lh-32 c-text-primary">註冊帳號</h1>
+      <span class="flex-1"></span>
+      <button type="button" class="btn btn--filled btn--superior" data-action="送出註冊">送出註冊</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">帳號類型</h2>
+      <fieldset class="field choices"><legend class="field__label"><i class="req">*</i>註冊身分</legend><div class="choices__row"><label class="choice"><input type="radio" id="register-c-2" name="register-g-1" value="承攬商" checked><span>承攬商</span></label><label class="choice"><input type="radio" id="register-c-3" name="register-g-1" value="租戶"><span>租戶</span></label></div></fieldset>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">帳號資訊</h2>
+    <label class="field" for="register-f-4"><span class="field__label"><i class="req">*</i>帳戶電子信箱</span><span class="control"><input id="register-f-4" type="text" value="service@lanxing.com.tw"></span></label>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="register-f-5"><span class="field__label"><i class="req">*</i>密碼</span><span class="control"><input id="register-f-5" type="password" value="••••••••••"></span></label></div>
+      <div class="flex-1"><label class="field" for="register-f-6"><span class="field__label"><i class="req">*</i>再次輸入密碼</span><span class="control"><input id="register-f-6" type="password" value="••••••••••"></span></label></div>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">公司資料</h2>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="register-f-7"><span class="field__label"><i class="req">*</i>公司全稱</span><span class="control"><input id="register-f-7" type="text" value="藍星營造有限公司"></span></label></div>
+      <div class="flex-1"><label class="field" for="register-f-8"><span class="field__label"><i class="req">*</i>統一編號</span><span class="control"><input id="register-f-8" type="text" value="12345678"></span></label></div>
+    </div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="register-f-9"><span class="field__label"><i class="req">*</i>發票抬頭</span><span class="control"><input id="register-f-9" type="text" value="藍星營造有限公司"></span></label></div>
+      <div class="flex-1"><label class="field" for="register-f-10"><span class="field__label"><i class="req">*</i>公司電話</span><span class="control"><input id="register-f-10" type="text" value="02-2345-6789"></span></label></div>
+    </div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="register-f-11"><span class="field__label"><i class="req">*</i>公司負責人</span><span class="control"><input id="register-f-11" type="text" value="方旭斌"></span></label></div>
+      <div class="flex-1"><label class="field" for="register-f-12"><span class="field__label"><i class="req">*</i>服務項目／專利技術</span><span class="control"><input id="register-f-12" type="text" value="室內裝修、水電配線"></span></label></div>
+    </div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="register-f-13"><span class="field__label"><i class="req">*</i>業務聯絡人</span><span class="control"><input id="register-f-13" type="text" value="王曉明"></span></label></div>
+      <div class="flex-1"><label class="field" for="register-f-14"><span class="field__label"><i class="req">*</i>聯絡人手機</span><span class="control"><input id="register-f-14" type="text" value="0912-345-678"></span></label></div>
+    </div>
+    <label class="field" for="register-f-15"><span class="field__label"><i class="req">*</i>聯絡人信箱</span><span class="control"><input id="register-f-15" type="text" value="wang@lanxing.com.tw"></span></label>
+    <div class="field"><span class="field__label"><i class="req">*</i>希望施工的廠區（供物業審核參考）</span><div class="control control--chips" data-multi="希望施工的廠區（供物業審核參考）"><span class="chip">A棟<button type="button" class="chip__x" aria-label="移除"><svg class="icon icon-16" aria-hidden="true"><use href="#i-close-line"/></svg></button></span><span class="chip">B棟<button type="button" class="chip__x" aria-label="移除"><svg class="icon icon-16" aria-hidden="true"><use href="#i-close-line"/></svg></button></span><button type="button" class="chip-add" aria-haspopup="listbox" aria-label="新增希望施工的廠區（供物業審核參考）">＋</button></div></div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">資格文件</h2>
+    <p class="text-13 lh-160" style="color:#737885">勞健保證明、責任保險請上傳有效期內的文件；文件過期時，系統會自動暫停承攬資格，更新後恢復。</p>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>公司登記證明／營業執照</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">營業登記證明.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>勞健保投保證明</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">勞保投保證明_202612.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2026.02.01"><span>2026.02.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.01.31"><span>2027.01.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>意外險／公共意外責任險</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label">專業許可證明（選填）</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>承攬商安全衛生同意書</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">安全衛生同意書_簽署版.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">同意條款</h2>
+    <fieldset class="field choices"><div class="choices__row"><label class="choice"><input type="checkbox" id="register-c-24" name="register-g-23" value="我同意《平台使用條款》與《個資告知事項》" checked><span>我同意《平台使用條款》與《個資告知事項》</span></label></div></fieldset>
+  </section>
+</div>

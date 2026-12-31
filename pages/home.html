@@ -1,0 +1,67 @@
+<!-- 首頁（物業端）（RWD） -->
+<div class="content">
+  <div class="stats row gap-16 ai-s">
+    <div class="stat col gap-6 p-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-12 lh-16 c-text-secondary">今日施工中</span>
+      <div class="row gap-6 ai-e">
+        <p class="text-28 fw-700 font-num c-text-primary">12</p>
+        <span class="text-12 lh-16 c-text-secondary">件</span>
+      </div>
+    </div>
+    <div class="stat col gap-6 p-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-12 lh-16 c-text-secondary">在場人員</span>
+      <div class="row gap-6 ai-e">
+        <p class="text-28 fw-700 font-num c-text-primary">46</p>
+        <span class="text-12 lh-16 c-text-secondary">人｜車輛 2 輛</span>
+      </div>
+    </div>
+    <div class="stat col gap-6 p-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-12 lh-16 c-text-secondary">今日巡查</span>
+      <div class="row gap-6 ai-e">
+        <p class="text-28 fw-700 font-num c-text-primary">2 / 8</p>
+        <span class="text-12 lh-16 c-text-secondary">已完成</span>
+      </div>
+    </div>
+    <div class="stat col gap-6 p-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-12 lh-16 c-text-secondary">待處理違規</span>
+      <div class="row gap-6 ai-e">
+        <p class="text-28 fw-700 font-num c-text-primary">4</p>
+        <span class="text-12 lh-16 c-text-secondary">件｜停工 1 件</span>
+      </div>
+    </div>
+  </div>
+  <div class="section-head row jc-e ai-e">
+    <div class="row ai-c flex-1">
+      <h2 class="section-title">待辦事項</h2>
+    </div>
+  </div>
+  <div class="task-list">
+    <article class="task"><div class="task__body"><span class="task__meta">施工審核與排程｜A棟 12F</span><strong class="task__title">CW-2026-0131｜誠品生活 待審核</strong><span class="task__time">2026-12-15 ～ 12-31</span></div><div class="task__actions"><button type="button" class="task__action" data-action="審核"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>審核</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">施工監督｜B棟 3F-301</span><strong class="task__title">VI-1215-01｜改善回報待確認</strong><span class="task__time">回報時間 2026-12-15 15:30</span></div><div class="task__actions"><button type="button" class="task__action" data-action="確認改善"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>確認改善</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">施工監督｜B棟 B1 機房</span><strong class="task__title">ST-1213-01｜復工申請待審核</strong><span class="task__time">申請時間 2026-12-14 16:20</span></div><div class="task__actions"><button type="button" class="task__action" data-action="審核復工"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-play-circle-02"/></svg>審核復工</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">完工與結案｜B棟 3F-301</span><strong class="task__title">CW-2026-0128｜完工申報待排定</strong><span class="task__time">申報時間 2026-12-14 17:10</span></div><div class="task__actions"><button type="button" class="task__action" data-action="排定驗收"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-calendar-add-01"/></svg>排定驗收</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">完工與結案｜B棟 3F-301</span><strong class="task__title">CW-2026-0128｜保證金待結算</strong><span class="task__time">應退 NT$44,500</span></div><div class="task__actions"><button type="button" class="task__action" data-action="結算"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-task-done-01"/></svg>結算</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">施工申請｜B棟 B1 機房</span><strong class="task__title">CW-2026-0122｜檢修報告待補件</strong><span class="task__time">補件期限 2026-12-17 17:00</span></div><div class="task__actions"><button type="button" class="task__action" data-action="補件"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-license-draft"/></svg>補件</button></div></article>
+  </div>
+  <hr>
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">今日施工</h2>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">A棟</button><button type="button" class="segmented__item" role="tab" aria-selected="false">B棟</button><button type="button" class="segmented__item" role="tab" aria-selected="false">特殊作業中</button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:130px"><col><col style="width:130px"><col style="width:130px"><col style="width:130px"><col style="width:100px"><col style="width:120px"><col style="width:56px"></colgroup><thead><tr><th scope="col">施工單</th><th scope="col">申請單位</th><th scope="col">承攬商</th><th scope="col">位置</th><th scope="col">特殊作業</th><th scope="col">在場人數</th><th scope="col">狀態</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>CW-2026-0128</td><td>富邦人壽</td><td>永豐營造</td><td>B棟 3F-301</td><td>動火、高架</td><td>8 人</td><td><span class="tag tag--theme">施工中</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0131</td><td>誠品生活</td><td>宏達機電</td><td>A棟 12F</td><td>電氣作業</td><td>5 人</td><td><span class="tag tag--theme">施工中</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0125</td><td>統一超商</td><td>崇友電梯</td><td>A棟 1F 機房</td><td>電氣作業</td><td>3 人</td><td><span class="tag tag--cyan">進場準備中</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0124</td><td>物業管理中心</td><td>中興消防</td><td>B棟 B1</td><td>局限空間</td><td>2 人</td><td><span class="tag tag--theme">施工中</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0122</td><td>物業管理中心</td><td>大安機電</td><td>B棟 B1 機房</td><td>—</td><td>0 人</td><td><span class="tag tag--error">停工</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0119</td><td>中華電信</td><td>全興拆除</td><td>A棟 15F</td><td>—</td><td>2 人</td><td><span class="tag tag--purple">驗收中</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

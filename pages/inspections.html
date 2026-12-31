@@ -1,0 +1,28 @@
+<!-- 施工監督－巡查任務（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab is-active" href="#inspections" aria-current="page">巡查任務</a><a class="tab" href="#inspection-records">巡查紀錄</a><a class="tab" href="#violations">違規紀錄</a><a class="tab" href="#stop-work">停工管理</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">巡查任務列表</h2>
+    <button type="button" class="btn btn--text btn--superior" data-action="新增巡查任務"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-add-line"/></svg>新增巡查任務</button>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">待巡查</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已完成</button><button type="button" class="segmented__item" role="tab" aria-selected="false">逾期</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:130px"><col style="width:80px"><col><col style="width:140px"><col style="width:173px"><col style="width:140px"><col style="width:120px"><col style="width:140px"><col style="width:56px"></colgroup><thead><tr><th scope="col">任務編號</th><th scope="col">日期</th><th scope="col">施工單</th><th scope="col">位置</th><th scope="col">巡查類型</th><th scope="col">來源</th><th scope="col">巡查人員</th><th scope="col">狀態</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>IN-1215-01</td><td>12-15</td><td>CW-2026-0128</td><td>B棟 3F-301</td><td>特殊作業：動火</td><td>系統排程</td><td>李安全</td><td><span class="tag tag--success">已完成</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IN-1215-02</td><td>12-15</td><td>CW-2026-0125</td><td>A棟 1F 機房</td><td>特殊作業：高架</td><td>系統排程</td><td>李安全</td><td><span class="tag tag--success">已完成</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IN-1215-03</td><td>12-15</td><td>CW-2026-0124</td><td>B棟 B1</td><td>特殊作業：局限空間</td><td>系統排程</td><td>李安全</td><td><span class="tag tag--warning">待巡查</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IN-1215-04</td><td>12-15</td><td>CW-2026-0131</td><td>A棟 12F</td><td>例行巡查</td><td>系統排程</td><td>王安衛</td><td><span class="tag tag--warning">待巡查</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IN-1215-05</td><td>12-15</td><td>CW-2026-0118</td><td>A棟 15F</td><td>特殊作業：高架</td><td>系統排程</td><td>王安衛</td><td><span class="tag tag--warning">待巡查</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IN-1215-06</td><td>12-15</td><td>CW-2026-0121</td><td>B棟 6F</td><td>臨時巡查</td><td>手動新增</td><td>林益凡</td><td><span class="tag tag--warning">待巡查</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IN-1214-07</td><td>12-14</td><td>CW-2026-0120</td><td>A棟 7F</td><td>例行巡查</td><td>系統排程</td><td>王安衛</td><td><span class="tag tag--error">逾期</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IN-1214-03</td><td>12-14</td><td>CW-2026-0128</td><td>B棟 3F-301</td><td>特殊作業：動火</td><td>系統排程</td><td>李安全</td><td><span class="tag tag--success">已完成</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

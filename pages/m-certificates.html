@@ -1,0 +1,29 @@
+<!-- 證照設定（彈窗）（承攬商管理）（桌面） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>證照設定</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button></header>
+<div class="dialog__body">
+  <div class="field"><span class="field__label"><i class="req">*</i>證照／文件</span><button type="button" class="control select" data-select="證照／文件" aria-haspopup="listbox"><span class="select__value">挖掘機操作</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+  <label class="field" for="m-certificates-f-2"><span class="field__label"><i class="req">*</i>名稱</span><span class="control"><input id="m-certificates-f-2" type="text" value="挖掘機操作"></span></label>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>類別</span><button type="button" class="control select" data-select="類別" aria-haspopup="listbox"><span class="select__value">人員證照</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>適用職工別</span><button type="button" class="control select" data-select="適用職工別" aria-haspopup="listbox"><span class="select__value">挖掘機操作員</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>效期計算方式</span><button type="button" class="control select" data-select="效期計算方式" aria-haspopup="listbox"><span class="select__value">依文件到期日（上傳時填寫）</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    <div class="flex-1"><label class="field" for="m-certificates-f-6"><span class="field__label">有效年限</span><span class="control control--disabled"><input id="m-certificates-f-6" type="text" value="—" readonly><span class="control__unit">年</span></span></label></div>
+  </div>
+  <div class="pair row ai-s flex-none">
+    <div class="field"><span class="field__label"><i class="req">*</i>到期處理</span><button type="button" class="control select" data-select="到期處理" aria-haspopup="listbox"><span class="select__value">禁止進場（進場查驗擋下）</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+  </div>
+  <label class="toggle-row" for="m-certificates-s-8"><span>啟用此項目</span><input type="checkbox" class="switch" id="m-certificates-s-8" checked></label>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">到期提醒</span>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-certificates-f-9"><span class="field__label"><i class="req">*</i>第一次提醒</span><span class="control"><input id="m-certificates-f-9" type="text" value="30"><span class="control__unit">天前</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-certificates-f-10"><span class="field__label"><i class="req">*</i>第二次提醒</span><span class="control"><input id="m-certificates-f-10" type="text" value="7"><span class="control__unit">天前</span></span></label></div>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>通知方式</span><button type="button" class="control select" data-select="通知方式" aria-haspopup="listbox"><span class="select__value">簡訊＋站內通知</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>通知對象</span><button type="button" class="control select" data-select="通知對象" aria-haspopup="listbox"><span class="select__value">承攬商業務聯絡人、物業承辦</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+  </div>
+</div>

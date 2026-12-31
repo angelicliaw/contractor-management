@@ -1,0 +1,43 @@
+<!-- 新增車輛（申請端）（RWD） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <h1 class="text-24 fw-700 lh-32 c-text-primary">新增車輛</h1>
+      <span class="flex-1"></span>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button>
+      <button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">車輛資料</h2>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="vehicle-new-f-1"><span class="field__label"><i class="req">*</i>車牌號碼</span><span class="control"><input id="vehicle-new-f-1" type="text" value="ABC-1234"></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>車輛類型</span><button type="button" class="control select" data-select="車輛類型" aria-haspopup="listbox"><span class="select__value">小貨車</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="vehicle-new-f-3"><span class="field__label"><i class="req">*</i>廠牌型號</span><span class="control"><input id="vehicle-new-f-3" type="text" value="三菱 Canter"></span></label></div>
+        <div class="flex-1"><label class="field" for="vehicle-new-f-4"><span class="field__label">車輛總重（噸）</span><span class="control"><input id="vehicle-new-f-4" type="text" value="3.5"></span></label></div>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">檢驗文件</h2>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>檢驗日期</span><button type="button" class="control range range--single" data-range="date" data-start="2026.05.20"><span>2026.05.20</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.05.31"><span>2027.05.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+    </div>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>合格檢驗報告</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">車輛檢驗報告_ABC-1234.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2026.09.01"><span>2026.09.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.08.31"><span>2027.08.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>行車執照</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">行照_ABC-1234.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2025.06.01"><span>2025.06.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.05.31"><span>2027.05.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+    </div>
+  </section>
+</div>

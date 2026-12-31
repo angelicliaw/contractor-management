@@ -1,0 +1,41 @@
+<!-- 承攬商詳情－名冊（物業端）（桌面） -->
+<div class="content">
+  <header class="card-head card-head--fixed col gap-12 pt-24 px-24 bb bc-border-tertiary">
+    <div class="row gap-8 ai-c" style="min-height:68px">
+      <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon c-text-primary" aria-hidden="true"><use href="#i-arrow-left-line"/></svg></button>
+      <div class="row gap-12 ai-c flex-1">
+        <h1 class="text-24 fw-700 lh-32 c-text-primary">全興拆除有限公司</h1>
+        <span class="tag tag--success">正常</span>
+      </div>
+      <button type="button" class="btn btn--text btn--danger" data-action="停權">停權</button>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="編輯可施工地點">編輯可施工地點</button>
+    </div>
+    <nav class="tabs"><a class="tab" href="#contractor-info">基本資料與資格</a><a class="tab is-active" href="#contractor-roster" aria-current="page">名冊</a><a class="tab" href="#contractor-works">施工紀錄</a><a class="tab" href="#contractor-violations">違規與記點</a></nav>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">名冊</h2>
+      <div class="alert alert--warning"><svg class="icon c-status-warning" aria-hidden="true"><use href="#i-error"/></svg><div><strong>已達暫停受理門檻</strong><span>12 個月內累計 11 點，已達 10 點暫停受理門檻，暫停受理新的施工申請。</span></div></div>
+      <section class="col gap-16 r-12">
+        <div class="toolbar row jc-e ai-s">
+          <div class="filters row gap-8 ai-c flex-1">
+            <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">人員 6</button><button type="button" class="segmented__item" role="tab" aria-selected="false">車輛 2</button><button type="button" class="segmented__item" role="tab" aria-selected="false">機具 1</button></div>
+            <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部職工別" aria-haspopup="listbox"><span class="select__value">全部職工別</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+          </div>
+        </div>
+        <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+          <div class="table-scroll"><table class="table" style="min-width:1104px"><colgroup><col style="width:120px"><col style="width:110px"><col style="width:120px"><col style="width:110px"><col style="width:100px"><col><col style="width:110px"><col style="width:56px"></colgroup><thead><tr><th scope="col">姓名</th><th scope="col">職工別</th><th scope="col">身分證字號</th><th scope="col">勞保有效至</th><th scope="col">安全訓練</th><th scope="col">特殊作業證照</th><th scope="col">入場資格</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+              <tbody>
+                <tr><td>張全興</td><td>工地主任</td><td>A12345****</td><td>2027-01-31</td><td><span class="tag tag--success">已完成</span></td><td>營造業職安衛業務主管（2028-05-31 到期）</td><td><span class="tag tag--success">可入場</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>李明哲</td><td>拆除技術工</td><td>F22345****</td><td>2027-01-31</td><td><span class="tag tag--success">已完成</span></td><td>移動式起重機操作（2027-08-31 到期）</td><td><span class="tag tag--success">可入場</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>王建國</td><td>拆除技術工</td><td>H12098****</td><td>2026-12-31</td><td><span class="tag tag--success">已完成</span></td><td>—</td><td><span class="tag tag--warning">即將到期</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>陳志豪</td><td>一般工</td><td>B12876****</td><td>2027-01-31</td><td><span class="tag tag--error">未完成</span></td><td>—</td><td><span class="tag tag--error">不可入場</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>林俊傑</td><td>挖掘機操作員</td><td>E12456****</td><td>2027-01-31</td><td><span class="tag tag--success">已完成</span></td><td>挖掘機操作（2027-11-30 到期）</td><td><span class="tag tag--success">可入場</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>黃美玲</td><td>安衛人員</td><td>A22781****</td><td>2027-01-31</td><td><span class="tag tag--success">已完成</span></td><td>甲種職安衛業務主管（2028-09-30 到期）</td><td><span class="tag tag--success">可入場</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+              </tbody></table></div>
+          <div class="pagination"></div>
+        </div>
+      </section>
+    </section>
+  </section>
+</div>

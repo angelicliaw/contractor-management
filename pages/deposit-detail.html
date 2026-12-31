@@ -1,0 +1,56 @@
+<!-- 保證金結算（物業端）（桌面） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-8 ai-c" style="min-height:68px">
+      <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon c-text-primary" aria-hidden="true"><use href="#i-arrow-left-line"/></svg></button>
+      <div class="row gap-12 ai-c flex-1">
+        <h1 class="text-24 fw-700 lh-32 c-text-primary">保證金結算｜CW-2026-0128</h1>
+        <span class="tag tag--warning">待結算</span>
+      </div>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="儲存草稿">儲存草稿</button>
+      <button type="button" class="btn btn--filled btn--superior" data-action="送出結算">送出結算</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">結算明細</h2>
+      <div class="col py-8 pl-20 bg-surface-background r-8">
+        <dl class="dl">
+          <div class="dl__row dl__row--lined"><dt>收取保證金</dt><dd>NT$50,000（2026-11-28 匯入）</dd></div>
+          <div class="dl__row dl__row--lined"><dt>違規扣款</dt><dd>−NT$2,000（VI-1215-01 一般｜2 點 × NT$1,000）</dd></div>
+          <div class="dl__row dl__row--lined"><dt>損壞賠償</dt><dd>−NT$3,500（B棟 3F 走廊壁面刮傷修補）</dd></div>
+          <div class="dl__row dl__row--lined"><dt>其他費用</dt><dd>NT$0</dd></div>
+          <div class="dl__row dl__row--lined"><dt>應退金額</dt><dd>NT$44,500</dd></div>
+        </dl>
+      </div>
+      <p class="text-12 lh-16 c-text-secondary">結算送出並經審核後，承攬商可於系統查看結算明細；如有異議，請聯繫物業承辦以人工方式處理。</p>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">退款資訊與損壞照片</h2>
+    <div class="col py-8 pl-20 bg-surface-background r-8">
+      <dl class="dl">
+        <div class="dl__row dl__row--lined"><dt>退款方式</dt><dd>匯款</dd></div>
+        <div class="dl__row dl__row--lined"><dt>退款帳戶</dt><dd>永豐營造｜台北富邦 012-****-5678</dd></div>
+        <div class="dl__row dl__row--lined"><dt>預計退款日</dt><dd>2026-12-20</dd></div>
+      </dl>
+    </div>
+    <div class="row gap-8 ai-s">
+      <span class="photo" style="width:96px;height:96px"></span>
+      <span class="photo" style="width:96px;height:96px"></span>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">結算審核</h2>
+    <div class="field"><span class="field__label"><i class="req">*</i>審核人</span><button type="button" class="control select" data-select="審核人" aria-haspopup="listbox"><span class="select__value">張經理（物業主管）</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    <label class="field" for="deposit-detail-f-2"><span class="field__label">結算備註</span><span class="control"><input id="deposit-detail-f-2" type="text" value="壁面修補由物業委外，依發票金額扣抵"></span></label>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">處理紀錄</h2>
+    <ol class="timeline">
+      <li><h3>待結算</h3><time>2026-12-16  11:10</time><dl class="dl dl--compact"><div class="dl__row"><dt>處理人員</dt><dd>系統</dd></div><div class="dl__row"><dt>說明</dt><dd>驗收通過，進入保證金結算</dd></div></dl></li>
+      <li><h3>驗收通過</h3><time>2026-12-16  10:45</time><dl class="dl dl--compact"><div class="dl__row"><dt>處理人員</dt><dd>林益凡／陳志明</dd></div><div class="dl__row"><dt>說明</dt><dd>雙方簽名完成驗收（AC-1216-01）</dd></div></dl></li>
+      <li><h3>待驗收</h3><time>2026-12-14  17:10</time><dl class="dl dl--compact"><div class="dl__row"><dt>處理人員</dt><dd>陳志明（永豐營造）</dd></div><div class="dl__row"><dt>說明</dt><dd>提交完工申報</dd></div></dl></li>
+    </ol>
+  </section>
+</div>

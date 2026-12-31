@@ -1,0 +1,37 @@
+<!-- 違規設定（彈窗）（施工監督）（桌面） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>違規設定</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button></header>
+<div class="dialog__body">
+  <div class="field"><span class="field__label"><i class="req">*</i>違規類型</span><button type="button" class="control select" data-select="違規類型" aria-haspopup="listbox"><span class="select__value">未戴安全帽</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>等級</span><button type="button" class="control select" data-select="等級" aria-haspopup="listbox"><span class="select__value">一般（有潛在危害，但無立即危險）</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>處置</span><button type="button" class="control select" data-select="處置" aria-haspopup="listbox"><span class="select__value">限期改善</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-4"><span class="field__label"><i class="req">*</i>預設記點</span><span class="control"><input id="m-violation-rules-f-4" type="text" value="1"><span class="control__unit">點</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-5"><span class="field__label"><i class="req">*</i>改善期限</span><span class="control"><input id="m-violation-rules-f-5" type="text" value="1"><span class="control__unit">日</span></span></label></div>
+  </div>
+  <label class="toggle-row" for="m-violation-rules-s-6"><span>啟用此違規類型</span><input type="checkbox" class="switch" id="m-violation-rules-s-6" checked></label>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">累計門檻與扣款</span>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-7"><span class="field__label"><i class="req">*</i>書面警告</span><span class="control"><input id="m-violation-rules-f-7" type="text" value="6"><span class="control__unit">點</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-8"><span class="field__label"><i class="req">*</i>暫停受理新申請</span><span class="control"><input id="m-violation-rules-f-8" type="text" value="10"><span class="control__unit">點</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-9"><span class="field__label"><i class="req">*</i>停權</span><span class="control"><input id="m-violation-rules-f-9" type="text" value="15"><span class="control__unit">點</span></span></label></div>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-10"><span class="field__label"><i class="req">*</i>每 1 點扣抵保證金</span><span class="control"><input id="m-violation-rules-f-10" type="text" value="1,000"><span class="control__unit">元</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-11"><span class="field__label"><i class="req">*</i>點數有效期</span><span class="control"><input id="m-violation-rules-f-11" type="text" value="12"><span class="control__unit">個月</span></span></label></div>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-12"><span class="field__label"><i class="req">*</i>申訴期限</span><span class="control"><input id="m-violation-rules-f-12" type="text" value="3"><span class="control__unit">工作日</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-violation-rules-f-13"><span class="field__label"><i class="req">*</i>再犯加倍期間</span><span class="control"><input id="m-violation-rules-f-13" type="text" value="30"><span class="control__unit">日</span></span></label></div>
+  </div>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">加重規則</span>
+  </div>
+  <label class="toggle-row" for="m-violation-rules-s-14"><span>逾期未改善：輕微自動升為一般並記 1 點；一般每逾期 1 日加記 1 點（單筆上限 +3）</span><input type="checkbox" class="switch" id="m-violation-rules-s-14" checked></label>
+  <label class="toggle-row" for="m-violation-rules-s-15"><span>連續逾期 3 日仍未改善，提示安衛人員開立停工單</span><input type="checkbox" class="switch" id="m-violation-rules-s-15" checked></label>
+  <label class="toggle-row" for="m-violation-rules-s-16"><span>同一承攬商 30 日內再犯同類違規，該筆點數 × 2</span><input type="checkbox" class="switch" id="m-violation-rules-s-16" checked></label>
+  <label class="toggle-row" for="m-violation-rules-s-17"><span>拒絕改善、妨礙巡查或冒用他人證件，直接視為重大並記 5 點</span><input type="checkbox" class="switch" id="m-violation-rules-s-17" checked></label>
+</div>

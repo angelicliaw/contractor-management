@@ -1,0 +1,41 @@
+<!-- 安全訓練設定（彈窗）（進場管制）（桌面） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>安全訓練設定</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button></header>
+<div class="dialog__body">
+  <p class="text-12" style="color:#6b7280">施工人員看完教材後作答，通過後才可進場；有效期內再次進場免重複受訓。</p>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">測驗設定</span>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-training-f-1"><span class="field__label"><i class="req">*</i>及格分數</span><span class="control"><input id="m-training-f-1" type="text" value="80"><span class="control__unit">分</span></span></label></div>
+    <div class="flex-1"><label class="field" for="m-training-f-2"><span class="field__label"><i class="req">*</i>每次出題</span><span class="control"><input id="m-training-f-2" type="text" value="10"><span class="control__unit">題</span></span><small class="field__help">由題庫隨機出題</small></label></div>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-training-f-3"><span class="field__label"><i class="req">*</i>作答次數</span><span class="control"><input id="m-training-f-3" type="text" value="3"><span class="control__unit">次</span></span><small class="field__help">未通過須重看指定單元</small></label></div>
+    <div class="flex-1"><label class="field" for="m-training-f-4"><span class="field__label"><i class="req">*</i>訓練有效期</span><span class="control"><input id="m-training-f-4" type="text" value="1"><span class="control__unit">年</span></span></label></div>
+  </div>
+  <label class="field" for="m-training-f-5"><span class="field__label"><i class="req">*</i>到期提醒</span><span class="control"><input id="m-training-f-5" type="text" value="30"><span class="control__unit">天前</span></span><small class="field__help">以簡訊通知施工人員</small></label>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">教材</span>
+  </div>
+  <div class="col gap-6">
+    <div class="field"><span class="field__label"><i class="req">*</i>教材單元</span><button type="button" class="control select" data-select="教材單元" aria-haspopup="listbox"><span class="select__value">1. 大樓施工規範</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    <span class="text-12" style="color:#6b7280">共 4 個單元，選單底部可新增。</span>
+  </div>
+  <label class="field" for="m-training-f-7"><span class="field__label"><i class="req">*</i>單元名稱</span><span class="control"><input id="m-training-f-7" type="text" value="大樓施工規範"></span></label>
+  <div class="row gap-8 py-10 px-12 ai-c b-all bc-border-tertiary r-8">
+    <span class="text-13 flex-1" style="color:#1f2937">01_大樓施工規範.mp4｜06:10</span>
+    <span class="text-13 fw-500" style="color:#0284c7">更換影片</span>
+  </div>
+  <div class="field"><span class="field__label"><i class="req">*</i>適用對象</span><button type="button" class="control select" data-select="適用對象" aria-haspopup="listbox"><span class="select__value">全部人員</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+  <label class="toggle-row" for="m-training-s-9"><span>啟用此單元</span><input type="checkbox" class="switch" id="m-training-s-9" checked></label>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">題庫</span>
+  </div>
+  <div class="row gap-8 py-12 px-16 ai-c r-8" style="background:#f9fafb">
+    <div class="col gap-2 flex-1">
+      <span class="text-14 fw-500" style="color:#111827">題庫共 32 題</span>
+      <p class="text-12" style="color:#6b7280">大樓規範 12｜危害告知 8｜緊急應變 6｜高架與電氣 6</p>
+    </div>
+    <span class="text-13 fw-500" style="color:#0284c7">＋ 新增題目</span>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+<!-- 開立停工單（物業端）（彈窗）（桌面） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>開立停工單</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="確定停工">確定停工</button></header>
+<div class="dialog__body">
+  <label class="field" for="m-stop-new-f-1"><span class="field__label"><i class="req">*</i>施工單</span><span class="control"><input id="m-stop-new-f-1" type="text" value="CW-2026-0118｜全興拆除｜A棟 15F"></span></label>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>關聯違規</span><button type="button" class="control select" data-select="關聯違規" aria-haspopup="listbox"><span class="select__value">VI-1214-02 開口未設護欄</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    <div class="flex-none" style="width:184px"><label class="field" for="m-stop-new-f-3"><span class="field__label"><i class="req">*</i>停工範圍</span><span class="control"><input id="m-stop-new-f-3" type="text" value="全部作業"></span></label></div>
+  </div>
+  <div class="field files"><span class="field__label"><i class="req">*</i>停工通知書／現場照片</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+  <fieldset class="field choices"><div class="choices__row"><label class="choice"><input type="checkbox" id="m-stop-new-c-5" name="m-stop-new-g-4" value="同步通知承攬商負責人與申請人" checked><span>同步通知承攬商負責人與申請人</span></label></div></fieldset>
+</div>

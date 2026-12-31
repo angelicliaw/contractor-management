@@ -1,0 +1,51 @@
+<!-- 報表與稽核－操作紀錄（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#report-overview">報表總覽</a><a class="tab" href="#report-entry">進場紀錄報表</a><a class="tab" href="#report-safety">承攬商安全績效</a><a class="tab" href="#report-audit">稽核資料包</a><a class="tab is-active" href="#report-log" aria-current="page">操作紀錄</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">操作紀錄</h2>
+    <button type="button" class="btn btn--outlined btn--superior" data-action="匯出紀錄"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-download"/></svg>匯出紀錄</button>
+  </div>
+  <div class="row gap-16 ai-s">
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">今日操作</span>
+      <p class="text-26 fw-600" style="color:#111827">23</p>
+      <span class="text-12" style="color:#6b7280">物業 15｜安衛 5｜租戶 3</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">本月操作</span>
+      <p class="text-26 fw-600" style="color:#111827">486</p>
+      <span class="text-12" style="color:#6b7280">12/01–12/16</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">系統自動處理</span>
+      <p class="text-26 fw-600" style="color:#111827">37</p>
+      <span class="text-12" style="color:#6b7280">自動停權 2｜逾期自動退回 4｜其他 31</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">匯出／下載</span>
+      <p class="text-26 fw-600" style="color:#111827">14</p>
+      <span class="text-12" style="color:#6b7280">報表 9｜稽核資料包 5</span>
+    </div>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">承攬商管理</button><button type="button" class="segmented__item" role="tab" aria-selected="false">施工單</button><button type="button" class="segmented__item" role="tab" aria-selected="false">違規與停工</button><button type="button" class="segmented__item" role="tab" aria-selected="false">匯出下載</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部操作人" aria-haspopup="listbox"><span class="select__value">全部操作人</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:240px"><button type="button" class="control control--outlined range" data-range="date" data-start="2026.12.01" data-end="2026.12.16"><span>2026.12.01</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.16</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:140px"><col style="width:130px"><col style="width:150px"><col style="width:120px"><col><col style="width:252px"><col style="width:56px"></colgroup><thead><tr><th scope="col">時間</th><th scope="col">操作人</th><th scope="col">角色</th><th scope="col">類型</th><th scope="col">操作內容</th><th scope="col">對象</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>12-16 10:42</td><td>林益凡</td><td>物業承辦</td><td><span class="tag tag--purple">匯出下載</span></td><td>下載稽核資料包</td><td>CW-2026-0115</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-16 09:00</td><td>系統</td><td>自動</td><td><span class="tag tag--progress">承攬商管理</span></td><td>資格文件過期，自動暫停承攬資格</td><td>大安室內設計有限公司</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-15 17:30</td><td>周佩君</td><td>安衛人員</td><td><span class="tag tag--warning">違規與停工</span></td><td>開立違規 VI-1215-01，記 2 點</td><td>永豐營造｜CW-2026-0128</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-15 15:20</td><td>林益凡</td><td>物業承辦</td><td><span class="tag tag--cyan">施工單</span></td><td>退回補件：保險證明已過期</td><td>CW-2026-0130</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-15 10:20</td><td>王小明</td><td>租戶（富邦人壽）</td><td><span class="tag tag--cyan">施工單</span></td><td>確認委託</td><td>CW-2026-0137</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-14 16:40</td><td>林益凡</td><td>物業承辦</td><td><span class="tag tag--progress">承攬商管理</span></td><td>停權：12 個月累計 13 點</td><td>立新空調有限公司</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-14 11:02</td><td>周佩君</td><td>安衛人員</td><td><span class="tag tag--warning">違規與停工</span></td><td>開立停工單 ST-1214-01</td><td>全興拆除｜CW-2026-0118</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>12-13 15:30</td><td>林益凡</td><td>物業承辦</td><td><span class="tag tag--warning">違規與停工</span></td><td>申訴成立，VI-1210-02 點數 3 → 2</td><td>全興拆除｜CW-2026-0119</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

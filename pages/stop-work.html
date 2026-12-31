@@ -1,0 +1,32 @@
+<!-- 施工監督－停工管理（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#inspections">巡查任務</a><a class="tab" href="#inspection-records">巡查紀錄</a><a class="tab" href="#violations">違規紀錄</a><a class="tab is-active" href="#stop-work" aria-current="page">停工管理</a></nav></div>
+<div class="content">
+  <div class="section-head row jc-e ai-e">
+    <div class="row ai-c flex-1">
+      <h2 class="section-title">待辦事項</h2>
+    </div>
+  </div>
+  <div class="task-list">
+    <article class="task"><div class="task__body"><span class="task__meta">動火作業未備滅火器 · B棟 B1 機房</span><strong class="task__title">CW-2026-0122｜大安機電</strong><span class="task__time">申請時間 2026-12-14 16:20</span></div><div class="task__actions"><button type="button" class="task__action task__action--danger" data-action="退回"><svg class="icon icon-16 c-status-error" aria-hidden="true"><use href="#i-cross-circle"/></svg>退回</button><button type="button" class="task__action" data-action="核准復工"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>核准復工</button></div></article>
+  </div>
+  <hr>
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">停工管理列表</h2>
+    <button type="button" class="btn btn--text btn--superior" data-action="開立停工單"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-add-line"/></svg>開立停工單</button>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">停工中</button><button type="button" class="segmented__item" role="tab" aria-selected="false">待審核復工</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已復工</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:130px"><col style="width:130px"><col style="width:120px"><col style="width:120px"><col><col style="width:120px"><col style="width:80px"><col style="width:120px"><col style="width:80px"><col style="width:56px"></colgroup><thead><tr><th scope="col">停工單號</th><th scope="col">施工單</th><th scope="col">承攬商</th><th scope="col">位置</th><th scope="col">停工原因</th><th scope="col">停工時間</th><th scope="col">開立人</th><th scope="col">狀態</th><th scope="col">動作</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>ST-1214-01</td><td>CW-2026-0118</td><td>全興拆除</td><td>A棟 15F</td><td>開口未設護欄（VI-1214-02）</td><td>12-14 14:20</td><td>李安全</td><td><span class="tag tag--error">停工中</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>ST-1213-01</td><td>CW-2026-0122</td><td>大安機電</td><td>B棟 B1 機房</td><td>動火作業未備滅火器（VI-1213-01）</td><td>12-13 11:40</td><td>王安衛</td><td><span class="tag tag--warning">待審核復工</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="審核"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>審核</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>ST-1201-02</td><td>CW-2026-0110</td><td>宏達機電</td><td>B棟 3F-307</td><td>未申請許可擅自動火</td><td>12-01 09:15</td><td>李安全</td><td><span class="tag tag--success">已復工</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

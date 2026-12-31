@@ -1,0 +1,26 @@
+<!-- 施工監督－巡查紀錄（物業端）（（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#inspections">巡查任務</a><a class="tab is-active" href="#inspection-records" aria-current="page">巡查紀錄</a><a class="tab" href="#violations">違規紀錄</a><a class="tab" href="#stop-work">停工管理</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">巡查紀錄列表</h2>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">有缺失</button><button type="button" class="segmented__item" role="tab" aria-selected="false">全部符合</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:240px"><button type="button" class="control control--outlined range" data-range="date" data-start="2026.12.01" data-end="2026.12.31"><span>2026.12.01</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:130px"><col style="width:126px"><col><col style="width:130px"><col style="width:140px"><col style="width:100px"><col style="width:100px"><col style="width:100px"><col style="width:120px"><col style="width:56px"></colgroup><thead><tr><th scope="col">紀錄編號</th><th scope="col">巡查時間</th><th scope="col">施工單</th><th scope="col">位置</th><th scope="col">巡查類型</th><th scope="col">巡查人員</th><th scope="col">符合項目</th><th scope="col">結果</th><th scope="col">衍生違規</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>IR-1215-01</td><td>12-15 09:20</td><td>CW-2026-0128</td><td>B棟 3F-301</td><td>特殊作業：動火</td><td>李安全</td><td>9 / 10 項</td><td><span class="tag tag--error">不符合</span></td><td>VI-1215-01</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IR-1215-02</td><td>12-15 10:05</td><td>CW-2026-0125</td><td>A棟 1F 機房</td><td>特殊作業：高架</td><td>李安全</td><td>8 / 8 項</td><td><span class="tag tag--success">符合</span></td><td>—</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IR-1214-03</td><td>12-14 09:40</td><td>CW-2026-0128</td><td>B棟 3F-301</td><td>特殊作業：動火</td><td>李安全</td><td>10 / 10 項</td><td><span class="tag tag--success">符合</span></td><td>—</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IR-1214-05</td><td>12-14 14:10</td><td>CW-2026-0118</td><td>A棟 15F</td><td>特殊作業：高架</td><td>王安衛</td><td>6 / 8 項</td><td><span class="tag tag--error">不符合</span></td><td>VI-1214-02</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IR-1213-02</td><td>12-13 11:30</td><td>CW-2026-0122</td><td>B棟 B1 機房</td><td>例行巡查</td><td>王安衛</td><td>7 / 8 項</td><td><span class="tag tag--error">不符合</span></td><td>VI-1213-01</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>IR-1213-04</td><td>12-13 15:00</td><td>CW-2026-0121</td><td>B棟 6F</td><td>臨時巡查</td><td>林益凡</td><td>5 / 5 項</td><td><span class="tag tag--success">符合</span></td><td>—</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

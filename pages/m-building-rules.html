@@ -1,0 +1,39 @@
+<!-- 大樓施工規範（彈窗）（表單專區）（桌面） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>大樓施工規範</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="儲存並發布">儲存並發布</button></header>
+<div class="dialog__body">
+  <div class="row gap-8 py-10 px-12 ai-c r-8" style="background:#f0f9ff">
+    <p class="text-13 flex-1" style="color:#0369a1">目前發布：裝修及施工管理規範 v3.2（2026-07-01 起生效）</p>
+    <span class="text-13 fw-500" style="color:#0284c7">檢視</span>
+  </div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-building-rules-f-1"><span class="field__label"><i class="req">*</i>新版本</span><span class="control"><input id="m-building-rules-f-1" type="text" value="v3.3"></span></label></div>
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>生效日</span><button type="button" class="control range range--single" data-range="date" data-start="2027.01.01"><span>2027.01.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+  </div>
+  <div class="col gap-8">
+    <div class="row px-8 ai-s">
+      <span class="text-14 fw-500 lh-20 c-status-error-emphasis">*</span>
+      <span class="text-14 fw-500 lh-20 c-text-tertiary flex-1">規範文件</span>
+    </div>
+    <div class="col px-8">
+      <div class="row gap-4 ai-c">
+        <svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg>
+        <span class="text-14 lh-20 c-text-primary flex-1">裝修及施工管理規範_v3.3.pdf</span>
+        <button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <label class="field" for="m-building-rules-f-3"><span class="field__label"><i class="req">*</i>異動說明</span><span class="control"><input id="m-building-rules-f-3" type="text" value="新增動火作業時段 09:00–16:00；貨梯使用時段延長至 19:30"></span></label>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">施工時段</span>
+  </div>
+  <div class="field"><span class="field__label"><i class="req">*</i>作業類別</span><button type="button" class="control select" data-select="作業類別" aria-haspopup="listbox"><span class="select__value">一般作業</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><label class="field" for="m-building-rules-f-5"><span class="field__label"><i class="req">*</i>平日時段（週一至週五）</span><span class="control"><input id="m-building-rules-f-5" type="text" value="08:00–17:00"></span></label></div>
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>假日</span><button type="button" class="control select" data-select="假日" aria-haspopup="listbox"><span class="select__value">不開放</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+  </div>
+  <div class="col pt-16 bt bc-border-tertiary">
+    <span class="text-14 fw-500" style="color:#111827">禁止事項</span>
+  </div>
+  <label class="field" for="m-building-rules-f-7"><span class="field__label">禁止事項（每行一項）</span><span class="control control--area"><textarea id="m-building-rules-f-7">不得遮蔽、移動或關閉消防設備（含偵煙器、灑水頭、消防栓）&#10;不得使用大樓垃圾間丟棄施工廢棄物&#10;施工期間不得占用車道、逃生通道及公共走道&#10;不得於室內使用明火加熱或炊煮（動火作業許可者除外）&#10;不得擅自變更建築主結構、防火區劃及外牆&#10;禁止於施工區域吸菸、飲酒及嚼食檳榔</textarea></span></label>
+  <fieldset class="field choices"><div class="choices__row"><label class="choice"><input type="checkbox" id="m-building-rules-c-9" name="m-building-rules-g-8" value="發布後通知所有承攬商與租戶" checked><span>發布後通知所有承攬商與租戶</span></label></div></fieldset>
+</div>

@@ -1,0 +1,11 @@
+<!-- 上傳表單（彈窗）（RWD） -->
+<header class="dialog__head"><button type="button" class="icon-btn" data-close aria-label="關閉"><svg class="icon c-text-tertiary" aria-hidden="true"><use href="#i-close-line"/></svg></button><h2>上傳表單</h2><button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button><button type="button" class="btn btn--filled btn--superior" data-action="上傳">上傳</button></header>
+<div class="dialog__body">
+  <label class="field" for="m-form-upload-f-1"><span class="field__label"><i class="req">*</i>表單名稱</span><span class="control"><input id="m-form-upload-f-1" type="text" value="危害告知單"></span></label>
+  <div class="pair row gap-16 ai-s">
+    <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>類別</span><button type="button" class="control select" data-select="類別" aria-haspopup="listbox"><span class="select__value">安全衛生</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+    <div class="flex-none" style="width:184px"><label class="field" for="m-form-upload-f-3"><span class="field__label"><i class="req">*</i>版本</span><span class="control"><input id="m-form-upload-f-3" type="text" value="v3.2"></span></label></div>
+  </div>
+  <div class="field files"><span class="field__label"><i class="req">*</i>表單檔案</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+  <fieldset class="field choices"><div class="choices__row"><label class="choice"><input type="checkbox" id="m-form-upload-c-5" name="m-form-upload-g-4" value="公開給申請端（租戶、承攬商可下載）" checked><span>公開給申請端（租戶、承攬商可下載）</span></label></div></fieldset>
+</div>

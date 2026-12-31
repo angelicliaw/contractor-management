@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>承攬商與施工管理平台</title>
+<meta name="claude:search" content="承攬商與施工管理平台的物業端、承攬商端、租戶端可操作網頁原型。可切換施工申請、審核與排程、進場管制、施工監督、完工與結案、承攬商管理、報表與稽核等頁面，操作篩選、下拉選單、表單與彈窗。白底淺藍的桌面版管理後台，資料皆為示範。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400..700&family=Noto+Serif+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/utilities.css">
+</head>
+<body>
+<div id="icons" hidden></div>
+<div id="device-bar" class="device-bar" hidden><span id="device-label"></span><button type="button" id="device-exit">回登入頁換身分</button></div>
+<div id="device">
+<div id="status-bar" class="status-bar" aria-hidden="true" hidden><span>9:41</span><svg width="64" height="16" viewBox="0 0 64 16"><path d="M0 10h3v3H0zM4.700 8h3v5h-3zM9.300 5.500h3V13h-3zM14 3h3v10h-3z"/><text x="20" y="12" font-size="11">5G</text><rect x="37.500" y="2.500" width="22" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="39.500" y="4.500" width="18" height="7" rx="1.500"/><path d="M61 6v4c1-.3 1.500-1 1.500-2S62 6.300 61 6z"/></svg></div>
+<div id="auth" class="auth-wrap" hidden></div>
+<div id="bare" class="bare" hidden></div>
+<div id="app" class="app" hidden>
+  <header class="header">
+    <button type="button" class="icon-btn" id="nav-toggle" aria-label="收合或展開選單"><svg class="icon c-text-secondary"><use href="#i-menu"/></svg></button>
+    <a class="brand" href="#home"><img src="assets/logo.png" alt="" width="20" height="20"><span>承攬商與施工管理平台</span></a>
+    <button type="button" class="header__btn has-dot" id="btn-notify" aria-label="通知" aria-haspopup="dialog"><svg class="icon"><use href="#i-notification-01"/></svg></button>
+    <a class="header__btn has-dot" href="#calendar" aria-label="施工行事曆"><svg class="icon"><use href="#i-calendar-03"/></svg></a>
+    <button type="button" class="account" id="btn-account" aria-haspopup="menu"><span class="account__avatar"><svg class="icon"><use href="#i-Avatar"/></svg></span><span>林益凡</span><svg class="icon"><use href="#i-arrow_drop_down"/></svg></button>
+  </header>
+  <nav class="nav" id="nav" aria-label="主選單"></nav>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/vendor-data.js"></script>
+<script src="js/tenant-data.js"></script>
+<script src="js/config.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/device.js"></script>
+<script src="js/datepicker.js"></script>
+<script src="js/simulate.js"></script>
+<script src="js/profiles.js"></script>
+<script src="js/table.js"></script>
+<script src="js/details.js"></script>
+<script src="js/dialogs.js"></script>
+<script src="js/docs.js"></script>
+<script src="js/vendor.js"></script>
+<script src="js/tenant.js"></script>
+<script src="js/field.js"></script>
+<script src="js/mobile.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

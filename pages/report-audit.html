@@ -1,0 +1,45 @@
+<!-- 報表與稽核－稽核資料包（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#report-overview">報表總覽</a><a class="tab" href="#report-entry">進場紀錄報表</a><a class="tab" href="#report-safety">承攬商安全績效</a><a class="tab is-active" href="#report-audit" aria-current="page">稽核資料包</a><a class="tab" href="#report-log">操作紀錄</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">稽核資料包</h2>
+  </div>
+  <div class="row gap-16 ai-s">
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">本年度施工單</span>
+      <p class="text-26 fw-600" style="color:#111827">132</p>
+      <span class="text-12" style="color:#6b7280">進行中 34｜已結案 98</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">可下載資料包</span>
+      <p class="text-26 fw-600" style="color:#111827">132</p>
+      <span class="text-12" style="color:#6b7280">每張施工單一個 ZIP 檔</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">本月下載次數</span>
+      <p class="text-26 fw-600" style="color:#111827">14</p>
+      <span class="text-12" style="color:#6b7280">最近一次 12-16 10:42 林益凡</span>
+    </div>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">進行中</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已結案</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部棟別" aria-haspopup="listbox"><span class="select__value">全部棟別</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:240px"><button type="button" class="control control--outlined range" data-range="date" data-start="2026.01.01" data-end="2026.12.31"><span>2026.01.01</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:140px"><col><col style="width:130px"><col style="width:110px"><col style="width:120px"><col style="width:100px"><col style="width:120px"><col style="width:132px"><col style="width:64px"></colgroup><thead><tr><th scope="col">施工單</th><th scope="col">工程名稱</th><th scope="col">發包單位</th><th scope="col">承攬商</th><th scope="col">位置</th><th scope="col">狀態</th><th scope="col">結案日期</th><th scope="col">檔案大小</th><th scope="col">下載</th></tr></thead>
+        <tbody>
+          <tr><td>CW-2026-0128</td><td>3F-301 辦公室室內裝修</td><td>富邦人壽</td><td>永豐營造</td><td>B棟 3F-301</td><td><span class="tag tag--progress">施工中</span></td><td>—</td><td>142 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+          <tr><td>CW-2026-0124</td><td>B1 消防管線更新</td><td>物業自行發包</td><td>中興消防</td><td>B棟 B1</td><td><span class="tag tag--progress">施工中</span></td><td>—</td><td>98 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+          <tr><td>CW-2026-0122</td><td>B1 機房配電盤更換</td><td>物業自行發包</td><td>大安機電</td><td>B棟 B1 機房</td><td><span class="tag tag--error">停工</span></td><td>—</td><td>76 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+          <tr><td>CW-2026-0119</td><td>15F 舊裝拆除工程</td><td>中華電信</td><td>全興拆除</td><td>A棟 15F</td><td><span class="tag tag--cyan">驗收中</span></td><td>—</td><td>186 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+          <tr><td>CW-2026-0115</td><td>3F-302 舊裝拆除</td><td>富邦人壽</td><td>全興拆除</td><td>B棟 3F-302</td><td><span class="tag tag--success">已結案</span></td><td>2026-11-28</td><td>210 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+          <tr><td>CW-2026-0109</td><td>3F-301 空調管線遷移</td><td>富邦人壽</td><td>宏達機電</td><td>B棟 3F-301</td><td><span class="tag tag--success">已結案</span></td><td>2026-10-15</td><td>124 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+          <tr><td>CW-2026-0098</td><td>3F 茶水間裝修</td><td>富邦人壽</td><td>永豐營造</td><td>B棟 3F</td><td><span class="tag tag--success">已結案</span></td><td>2026-09-02</td><td>165 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+          <tr><td>CW-2026-0087</td><td>B棟 貨梯控制系統更新</td><td>物業自行發包</td><td>崇友電梯</td><td>B棟 貨梯</td><td><span class="tag tag--success">已結案</span></td><td>2026-07-21</td><td>88 MB</td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-download aria-label="下載"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-download"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

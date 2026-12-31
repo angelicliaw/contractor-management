@@ -1,0 +1,74 @@
+<!-- 新增人員（申請端）（RWD） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <h1 class="text-24 fw-700 lh-32 c-text-primary">新增人員</h1>
+      <span class="flex-1"></span>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button>
+      <button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">基本資料</h2>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="person-new-f-1"><span class="field__label"><i class="req">*</i>所屬公司</span><span class="control control--disabled"><input id="person-new-f-1" type="text" value="永豐營造股份有限公司" readonly></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>職工別</span><button type="button" class="control select" data-select="職工別" aria-haspopup="listbox"><span class="select__value">電焊技術工</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="person-new-f-3"><span class="field__label"><i class="req">*</i>姓名</span><span class="control"><input id="person-new-f-3" type="text" value="李明哲"></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>國籍</span><button type="button" class="control select" data-select="國籍" aria-haspopup="listbox"><span class="select__value">本國籍</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="person-new-f-5"><span class="field__label"><i class="req">*</i>身分證字號／護照號碼</span><span class="control"><input id="person-new-f-5" type="text" value="F223456789"></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>出生日期</span><button type="button" class="control range range--single" data-range="date" data-start="1988.05.12"><span>1988.05.12</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="person-new-f-7"><span class="field__label"><i class="req">*</i>手機</span><span class="control"><input id="person-new-f-7" type="text" value="0912-345-678"></span></label></div>
+        <div class="flex-1"><label class="field" for="person-new-f-8"><span class="field__label">血型</span><span class="control"><input id="person-new-f-8" type="text" value="O"></span></label></div>
+      </div>
+      <label class="field" for="person-new-f-9"><span class="field__label">聯絡地址</span><span class="control"><input id="person-new-f-9" type="text" value="新北市板橋區文化路一段 100 號"></span></label>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="person-new-f-10"><span class="field__label">緊急聯絡人</span><span class="control"><input id="person-new-f-10" type="text" value="李美華"></span></label></div>
+        <div class="flex-1"><label class="field" for="person-new-f-11"><span class="field__label">緊急聯絡人手機</span><span class="control"><input id="person-new-f-11" type="text" value="0922-111-222"></span></label></div>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">勞保與職災保險</h2>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>勞保／職災保險投保日期</span><button type="button" class="control range range--single" data-range="date" data-start="2023.05.05"><span>2023.05.05</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.01.31"><span>2027.01.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+    </div>
+    <div class="field files"><span class="field__label"><i class="req">*</i>投保證明</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">勞保投保證明_李明哲.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">證件與照片</h2>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>身分證正面</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">身分證正面.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>身分證反面</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">身分證反面.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>正面清晰照片</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">大頭照.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">教育訓練與證照</h2>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>一般安全衛生教育訓練紀錄</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">一般安衛訓練_2026.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>發證日期</span><button type="button" class="control range range--single" data-range="date" data-start="2026.03.31"><span>2026.03.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label">有效期限（系統計算）</span><button type="button" class="control control--disabled range range--single" data-range="date" data-start="2029.03.31" disabled><span>2029.03.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button><small class="field__help">依發證日起算 3 年</small></div></div>
+      </div>
+      <div class="field files"><span class="field__label">作業主管教育訓練紀錄（選填）</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>發證日期</span><button type="button" class="control range range--single is-empty" data-range="date" data-start=""><span>年／月／日</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><label class="field" for="person-new-f-17"><span class="field__label">有效期限（系統計算）</span><span class="control control--disabled"><input id="person-new-f-17" type="text" value="依發證日起算 3 年" readonly></span></label></div>
+      </div>
+      <div class="field files"><span class="field__label">特殊作業證照（選填）</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">電焊技術士證_乙級.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2025.07.01"><span>2025.07.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2028.06.30"><span>2028.06.30</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+    </div>
+    <div class="alert alert--warning"><svg class="icon c-status-warning" aria-hidden="true"><use href="#i-error"/></svg><div><strong>線上安全訓練</strong><span>儲存後系統會以簡訊寄送線上安全訓練連結；完成測驗後，此人員才能加入施工申請。</span></div></div>
+  </section>
+</div>

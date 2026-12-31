@@ -1,0 +1,54 @@
+<!-- 報表與稽核－承攬商安全績效（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#report-overview">報表總覽</a><a class="tab" href="#report-entry">進場紀錄報表</a><a class="tab is-active" href="#report-safety" aria-current="page">承攬商安全績效</a><a class="tab" href="#report-audit">稽核資料包</a><a class="tab" href="#report-log">操作紀錄</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">承攬商安全績效</h2>
+    <button type="button" class="btn btn--outlined btn--superior" data-action="匯出報表"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-download"/></svg>匯出報表</button>
+  </div>
+  <div class="row gap-16 ai-s">
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">違規件數</span>
+      <p class="text-26 fw-600" style="color:#111827">18</p>
+      <span class="text-12" style="color:#6b7280">輕微 6｜一般 8｜重大 4</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">停工次數</span>
+      <p class="text-26 fw-600" style="color:#111827">3</p>
+      <span class="text-12" style="color:#059669">較去年同期 −2</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">事故件數</span>
+      <p class="text-26 fw-600" style="color:#111827">2</p>
+      <span class="text-12" style="color:#6b7280">皆為輕傷，已結案</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">驗收一次通過率</span>
+      <p class="text-26 fw-600" style="color:#111827">84%</p>
+      <span class="text-12" style="color:#059669">較去年同期 +6%</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">達門檻承攬商</span>
+      <p class="text-26 fw-600" style="color:#111827">3</p>
+      <span class="text-12" style="color:#dc2626">停權 1｜暫停受理 1｜接近警告 1</span>
+    </div>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">近 12 個月</button><button type="button" class="segmented__item" role="tab" aria-selected="false">今年</button><button type="button" class="segmented__item" role="tab" aria-selected="false">去年</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部服務項目" aria-haspopup="listbox"><span class="select__value">全部服務項目</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    </div>
+  </div>
+  <p class="text-12" style="color:#6b7280">累計門檻：6 點書面警告｜10 點暫停受理新申請｜15 點停權。點數自開立日起滾動 12 個月計算。</p>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col><col style="width:96px"><col style="width:80px"><col style="width:80px"><col style="width:80px"><col style="width:110px"><col style="width:80px"><col style="width:64px"><col style="width:124px"><col style="width:182px"><col style="width:56px"></colgroup><thead><tr><th scope="col">承攬商</th><th scope="col">施工件數</th><th scope="col">輕微違規</th><th scope="col">一般違規</th><th scope="col">重大違規</th><th scope="col">累計記點</th><th scope="col">停工次數</th><th scope="col">事故</th><th scope="col">驗收一次通過率</th><th scope="col">門檻狀態</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>立新空調有限公司</td><td>5</td><td>1</td><td>2</td><td>2</td><td>13 / 15</td><td>1</td><td>1</td><td>60%</td><td><span class="tag tag--error">已停權</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>全興拆除有限公司</td><td>9</td><td>2</td><td>2</td><td>2</td><td>11 / 15</td><td>1</td><td>1</td><td>67%</td><td><span class="tag tag--error">已達暫停受理</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>大安機電工程有限公司</td><td>6</td><td>1</td><td>2</td><td>0</td><td>5 / 15</td><td>1</td><td>0</td><td>83%</td><td><span class="tag tag--warning">接近書面警告</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>永豐營造股份有限公司</td><td>14</td><td>2</td><td>1</td><td>0</td><td>2 / 15</td><td>0</td><td>0</td><td>93%</td><td><span class="tag tag--success">正常</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>大安室內設計有限公司</td><td>3</td><td>0</td><td>1</td><td>0</td><td>2 / 15</td><td>0</td><td>0</td><td>100%</td><td><span class="tag tag--success">正常</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>崇友電梯股份有限公司</td><td>11</td><td>0</td><td>0</td><td>0</td><td>0 / 15</td><td>0</td><td>0</td><td>100%</td><td><span class="tag tag--success">正常</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

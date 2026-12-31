@@ -1,0 +1,281 @@
+<!-- 報表與稽核－報表總覽（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab is-active" href="#report-overview" aria-current="page">報表總覽</a><a class="tab" href="#report-entry">進場紀錄報表</a><a class="tab" href="#report-safety">承攬商安全績效</a><a class="tab" href="#report-audit">稽核資料包</a><a class="tab" href="#report-log">操作紀錄</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">報表總覽</h2>
+    <button type="button" class="btn btn--outlined btn--superior" data-action="匯出報表"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-download"/></svg>匯出報表</button>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">本月</button><button type="button" class="segmented__item" role="tab" aria-selected="false">本季</button><button type="button" class="segmented__item" role="tab" aria-selected="false">今年</button><button type="button" class="segmented__item" role="tab" aria-selected="false">自訂</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部棟別" aria-haspopup="listbox"><span class="select__value">全部棟別</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部發包類型" aria-haspopup="listbox"><span class="select__value">全部發包類型</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:240px"><button type="button" class="control control--outlined range" data-range="date" data-start="2026.12.01" data-end="2026.12.16"><span>2026.12.01</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.16</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    </div>
+  </div>
+  <div class="kpis row gap-16 ai-s">
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">施工單數</span>
+      <span class="text-24 fw-600" style="color:#111827">46</span>
+      <span class="text-12" style="color:#059669">較上月 +4</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">平均審核天數</span>
+      <span class="text-24 fw-600" style="color:#111827">2.4 天</span>
+      <span class="text-12" style="color:#6b7280">租戶確認 0.9｜物業審核 1.5</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">逾期完工比例</span>
+      <span class="text-24 fw-600" style="color:#111827">8.7%</span>
+      <span class="text-12" style="color:#dc2626">4 件逾期｜較上月 +1.2%</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">作業許可</span>
+      <span class="text-24 fw-600" style="color:#111827">57</span>
+      <span class="text-12" style="color:#059669">較上月 +6</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">違規件數</span>
+      <span class="text-24 fw-600" style="color:#111827">3</span>
+      <span class="text-12" style="color:#dc2626">重大 1｜一般 2</span>
+    </div>
+    <div class="kpi col gap-8 py-16 px-20 bg-surface-primary r-12 shadow-card flex-1">
+      <span class="text-13" style="color:#6b7280">驗收一次通過率</span>
+      <span class="text-24 fw-600" style="color:#111827">86%</span>
+      <span class="text-12" style="color:#059669">較上月 +3%</span>
+    </div>
+  </div>
+  <div class="row gap-16 ai-s">
+    <div class="kpi col gap-16 py-20 px-24 bg-surface-primary r-12 shadow-card flex-1 as-st">
+      <span class="text-15 fw-500" style="color:#111827">每月施工單數</span>
+      <div class="row gap-16 ai-s">
+        <div class="item row gap-6 ai-c flex-none">
+          <div class="r-2 flex-none" style="background:#2563eb;width:10px;height:10px"></div>
+          <span class="text-12" style="color:#4b5563">租戶發包</span>
+        </div>
+        <div class="item row gap-6 ai-c flex-none">
+          <div class="r-2 flex-none" style="background:#93c5fd;width:10px;height:10px"></div>
+          <span class="text-12" style="color:#4b5563">物業自行發包</span>
+        </div>
+      </div>
+      <div class="row px-16 jc-sb ai-e bc-border-tertiary">
+        <div class="col gap-6 ai-c flex-none" style="width:100px">
+          <span class="text-12 fw-500 ta-c" style="color:#6b7280;width:48px;max-width:100%">32</span>
+          <div class="col">
+            <div style="background:#93c5fd;border-radius:4px 4px 0px 0px;width:40px;max-width:100%;height:29px"></div>
+            <div style="background:#2563eb;width:40px;max-width:100%;height:86px"></div>
+          </div>
+          <span class="text-12 ta-c" style="color:#6b7380;width:48px;max-width:100%">7月</span>
+        </div>
+        <div class="col gap-6 ai-c flex-none" style="width:100px">
+          <span class="text-12 fw-500 ta-c" style="color:#6b7280;width:48px;max-width:100%">37</span>
+          <div class="col">
+            <div style="background:#93c5fd;border-radius:4px 4px 0px 0px;width:40px;max-width:100%;height:32px"></div>
+            <div style="background:#2563eb;width:40px;max-width:100%;height:101px"></div>
+          </div>
+          <span class="text-12 ta-c" style="color:#6b7380;width:48px;max-width:100%">8月</span>
+        </div>
+        <div class="col gap-6 ai-c flex-none" style="width:100px">
+          <span class="text-12 fw-500 ta-c" style="color:#6b7280;width:48px;max-width:100%">38</span>
+          <div class="col">
+            <div style="background:#93c5fd;border-radius:4px 4px 0px 0px;width:40px;max-width:100%;height:25px"></div>
+            <div style="background:#2563eb;width:40px;max-width:100%;height:112px"></div>
+          </div>
+          <span class="text-12 ta-c" style="color:#6b7380;width:48px;max-width:100%">9月</span>
+        </div>
+        <div class="col gap-6 ai-c flex-none" style="width:100px">
+          <span class="text-12 fw-500 ta-c" style="color:#6b7280;width:48px;max-width:100%">37</span>
+          <div class="col">
+            <div style="background:#93c5fd;border-radius:4px 4px 0px 0px;width:40px;max-width:100%;height:36px"></div>
+            <div style="background:#2563eb;width:40px;max-width:100%;height:97px"></div>
+          </div>
+          <span class="text-12 ta-c" style="color:#6b7380;width:48px;max-width:100%">10月</span>
+        </div>
+        <div class="col gap-6 ai-c flex-none" style="width:100px">
+          <span class="text-12 fw-500 ta-c" style="color:#6b7280;width:48px;max-width:100%">42</span>
+          <div class="col">
+            <div style="background:#93c5fd;border-radius:4px 4px 0px 0px;width:40px;max-width:100%;height:32px"></div>
+            <div style="background:#2563eb;width:40px;max-width:100%;height:119px"></div>
+          </div>
+          <span class="text-12 ta-c" style="color:#6b7380;width:48px;max-width:100%">11月</span>
+        </div>
+        <div class="col gap-6 ai-c flex-none" style="width:100px">
+          <span class="text-12 fw-500 ta-c" style="color:#111827;width:48px;max-width:100%">46</span>
+          <div class="col">
+            <div style="background:#93c5fd;border-radius:4px 4px 0px 0px;width:40px;max-width:100%;height:40px"></div>
+            <div style="background:#2563eb;width:40px;max-width:100%;height:126px"></div>
+          </div>
+          <span class="text-12 ta-c" style="color:#6b7380;width:48px;max-width:100%">12月</span>
+        </div>
+      </div>
+    </div>
+    <div class="kpi col gap-16 py-20 px-24 bg-surface-primary r-12 shadow-card flex-none as-st" style="width:400px">
+      <div class="row gap-2 ai-s">
+        <span class="text-15 fw-500 flex-1" style="color:#111827">本月施工單狀態</span>
+        <span class="text-12" style="color:#6b7280">共 46 件</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:76px">施工中</span>
+        <div class="row ai-s r-4 flex-1" style="background:#f3f4f6">
+          <div class="r-4 flex-none" style="background:#2563eb;width:200px;height:10px"></div>
+        </div>
+        <span class="text-13 fw-500 ta-r flex-none" style="color:#111827;width:22px">12</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:76px">已結案</span>
+        <div class="row ai-s r-4 flex-1" style="background:#f3f4f6">
+          <div class="r-4 flex-none" style="background:#10b981;width:150px;height:10px"></div>
+        </div>
+        <span class="text-13 fw-500 ta-r flex-none" style="color:#111827;width:22px">9</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:76px">進場準備</span>
+        <div class="row ai-s r-4 flex-1" style="background:#f3f4f6">
+          <div class="r-4 flex-none" style="background:#60a5fa;width:133px;height:10px"></div>
+        </div>
+        <span class="text-13 fw-500 ta-r flex-none" style="color:#111827;width:22px">8</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:76px">審核中</span>
+        <div class="row ai-s r-4 flex-1" style="background:#f3f4f6">
+          <div class="r-4 flex-none" style="background:#8b5cf6;width:100px;height:10px"></div>
+        </div>
+        <span class="text-13 fw-500 ta-r flex-none" style="color:#111827;width:22px">6</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:76px">驗收中</span>
+        <div class="row ai-s r-4 flex-1" style="background:#f3f4f6">
+          <div class="r-4 flex-none" style="background:#06b6d4;width:83px;height:10px"></div>
+        </div>
+        <span class="text-13 fw-500 ta-r flex-none" style="color:#111827;width:22px">5</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:76px">待租戶確認</span>
+        <div class="row ai-s r-4 flex-1" style="background:#f3f4f6">
+          <div class="r-4 flex-none" style="background:#f59e0b;width:67px;height:10px"></div>
+        </div>
+        <span class="text-13 fw-500 ta-r flex-none" style="color:#111827;width:22px">4</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:76px">停工</span>
+        <div class="row ai-s r-4 flex-1" style="background:#f3f4f6">
+          <div class="r-4 flex-none" style="background:#ef4444;width:33px;height:10px"></div>
+        </div>
+        <span class="text-13 fw-500 ta-r flex-none" style="color:#111827;width:22px">2</span>
+      </div>
+    </div>
+  </div>
+  <div class="row gap-16 ai-s">
+    <div class="kpi col gap-16 py-20 px-24 bg-surface-primary r-12 shadow-card flex-1 as-st">
+      <span class="text-15 fw-500" style="color:#111827">平均審核天數</span>
+      <div class="row gap-16 ai-s">
+        <div class="item row gap-6 ai-c flex-none">
+          <div class="r-2 flex-none" style="background:#fbbf24;width:10px;height:10px"></div>
+          <span class="text-12" style="color:#4b5563">租戶確認</span>
+        </div>
+        <div class="item row gap-6 ai-c flex-none">
+          <div class="r-2 flex-none" style="background:#2563eb;width:10px;height:10px"></div>
+          <span class="text-12" style="color:#4b5563">物業審核</span>
+        </div>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:56px">拆除</span>
+        <div class="row ai-s r-3 flex-none">
+          <div class="flex-none" style="background:#fbbf24;width:68px;height:12px"></div>
+          <div class="flex-none" style="background:#2563eb;width:143px;height:12px"></div>
+        </div>
+        <span class="text-13 fw-500" style="color:#111827">3.4 天</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:56px">室內裝修</span>
+        <div class="row ai-s r-3 flex-none">
+          <div class="flex-none" style="background:#fbbf24;width:56px;height:12px"></div>
+          <div class="flex-none" style="background:#2563eb;width:99px;height:12px"></div>
+        </div>
+        <span class="text-13 fw-500" style="color:#111827">2.5 天</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:56px">電梯</span>
+        <div class="row ai-s r-3 flex-none">
+          <div class="flex-none" style="background:#fbbf24;width:50px;height:12px"></div>
+          <div class="flex-none" style="background:#2563eb;width:93px;height:12px"></div>
+        </div>
+        <span class="text-13 fw-500" style="color:#111827">2.3 天</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:56px">機電</span>
+        <div class="row ai-s r-3 flex-none">
+          <div class="flex-none" style="background:#fbbf24;width:43px;height:12px"></div>
+          <div class="flex-none" style="background:#2563eb;width:87px;height:12px"></div>
+        </div>
+        <span class="text-13 fw-500" style="color:#111827">2.1 天</span>
+      </div>
+      <div class="row gap-10 ai-c">
+        <span class="text-13 flex-none" style="color:#374151;width:56px">消防</span>
+        <div class="row ai-s r-3 flex-none">
+          <div class="flex-none" style="background:#2563eb;width:74px;height:12px"></div>
+        </div>
+        <span class="text-13 fw-500" style="color:#111827">1.2 天</span>
+      </div>
+      <span class="text-12" style="color:#9ca3af">消防為物業自行發包，不經租戶確認。</span>
+    </div>
+    <div class="kpi col gap-16 py-20 px-24 bg-surface-primary r-12 shadow-card flex-1 as-st">
+      <div class="row gap-2 ai-s">
+        <span class="text-15 fw-500 flex-1" style="color:#111827">作業許可統計</span>
+        <span class="text-12" style="color:#6b7280">本月共 57 件</span>
+      </div>
+      <div class="col">
+        <div class="row py-8 ai-s bb" style="border-color:#f3f4f6">
+          <span class="text-13 flex-1" style="color:#6b7280">類別</span>
+          <span class="text-13 ta-r flex-none" style="color:#6b7280;width:72px">件數</span>
+          <span class="text-13 ta-r flex-none" style="color:#6b7280;width:72px">平均審核</span>
+        </div>
+        <div class="row py-8 ai-s bb" style="border-color:#f3f4f6">
+          <span class="text-13 flex-1" style="color:#1f2937">高架作業</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">21</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">1.1 天</span>
+        </div>
+        <div class="row py-8 ai-s bb" style="border-color:#f3f4f6">
+          <span class="text-13 flex-1" style="color:#1f2937">動火作業</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">18</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">1.3 天</span>
+        </div>
+        <div class="row py-8 ai-s bb" style="border-color:#f3f4f6">
+          <span class="text-13 flex-1" style="color:#1f2937">電氣／停電</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">8</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">1.4 天</span>
+        </div>
+        <div class="row py-8 ai-s bb" style="border-color:#f3f4f6">
+          <span class="text-13 flex-1" style="color:#1f2937">吊掛作業</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">6</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">1.6 天</span>
+        </div>
+        <div class="row py-8 ai-s bb" style="border-color:#f3f4f6">
+          <span class="text-13 flex-1" style="color:#1f2937">局限空間</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">4</span>
+          <span class="text-13 fw-500 ta-r flex-none" style="color:#1f2937;width:72px">2.0 天</span>
+        </div>
+      </div>
+    </div>
+    <div class="kpi col gap-16 py-20 px-24 bg-surface-primary r-12 shadow-card flex-none as-st" style="width:300px">
+      <span class="text-15 fw-500" style="color:#111827">租戶退回率</span>
+      <div class="row gap-8 ai-s">
+        <p class="text-32 fw-600" style="color:#111827">6.5%</p>
+        <span class="text-13" style="color:#6b7280">3 / 46 件</span>
+      </div>
+      <span class="text-13 fw-500" style="color:#374151">退回原因</span>
+      <div class="row gap-8 ai-s">
+        <span class="text-13 flex-1" style="color:#4b5563">非本單位發包</span>
+        <span class="text-13 fw-500" style="color:#111827">1 件</span>
+      </div>
+      <div class="row gap-8 ai-s">
+        <span class="text-13 flex-1" style="color:#4b5563">施工時段需調整</span>
+        <span class="text-13 fw-500" style="color:#111827">1 件</span>
+      </div>
+      <div class="row gap-8 ai-s">
+        <span class="text-13 flex-1" style="color:#4b5563">施工位置有誤</span>
+        <span class="text-13 fw-500" style="color:#111827">1 件</span>
+      </div>
+    </div>
+  </div>
+</div>

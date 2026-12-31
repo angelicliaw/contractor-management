@@ -1,0 +1,39 @@
+<!-- 新增重型機具（申請端）（RWD） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <h1 class="text-24 fw-700 lh-32 c-text-primary">新增重型機具</h1>
+      <span class="flex-1"></span>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="取消">取消</button>
+      <button type="button" class="btn btn--filled btn--superior" data-action="儲存">儲存</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">機具資料</h2>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="machine-new-f-1"><span class="field__label"><i class="req">*</i>設備編號</span><span class="control"><input id="machine-new-f-1" type="text" value="EXC-0105"></span></label></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>機具種類</span><button type="button" class="control select" data-select="機具種類" aria-haspopup="listbox"><span class="select__value">挖掘機</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div></div>
+      </div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="machine-new-f-3"><span class="field__label"><i class="req">*</i>廠牌型號</span><span class="control"><input id="machine-new-f-3" type="text" value="小松 PC30"></span></label></div>
+        <div class="flex-1"><label class="field" for="machine-new-f-4"><span class="field__label">出廠年份</span><span class="control"><input id="machine-new-f-4" type="text" value="2019"></span></label></div>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">檢驗文件</h2>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>檢驗日期</span><button type="button" class="control range range--single" data-range="date" data-start="2026.01.16"><span>2026.01.16</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.01.15"><span>2027.01.15</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+    </div>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>合格檢驗報告</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">機具檢查合格證_EXC-0105.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2026.05.01"><span>2026.05.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.04.30"><span>2027.04.30</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>設備照片</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">EXC-0105_外觀.jpg</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+    </div>
+  </section>
+</div>

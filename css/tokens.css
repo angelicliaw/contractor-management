@@ -1,0 +1,51 @@
+/* 設計變數：名稱與數值取自 Figma Variables */
+:root {
+  --surface-background: #f9fafb;
+  --surface-disabled: #e5e7eb;
+  --surface-invert: #1e2939;
+  --surface-popup: #ffffff;
+  --surface-primary: #ffffff;
+  --surface-table-header: rgb(232 228 227 / 50%);
+  --surface-theme: #f0f9ff;
+
+  --text-disabled: #d1d5dc;
+  --text-invert: #ffffff;
+  --text-primary: #1e2939;
+  --text-quaternary: #99a1af;
+  --text-secondary: #4a5565;
+  --text-tertiary: #6a7282;
+  --text-theme: #0084d1;
+
+  --link-accent: #00d3f3;
+  --link-filled: #00a6f4;
+  --link-filled-hover: #00bcff;
+  --link-standard: #f9fafb;
+  --link-tonal-focus: #b8e6fe;
+  --link-tonal-hover: #dff2fe;
+
+  --border-primary: #d1d5dc;
+  --border-quaternary: #f3f4f6;
+  --border-tertiary: #e5e7eb;
+  --border-theme: #0084d1;
+
+  --status-error: #fb2c36;
+  --status-error-emphasis: #e7000b;
+  --status-error-light: rgb(255 100 103 / 10%);
+  --status-inactive: #a1a1a1;
+  --status-inactive-light: rgb(161 161 161 / 10%);
+  --status-info: #2b7fff;
+  --status-info-light: rgb(43 127 255 / 10%);
+  --status-success: #00d492;
+  --status-success-light: rgb(0 212 146 / 10%);
+  --status-warning: #ffd230;
+  --status-warning-light: rgb(255 185 0 / 10%);
+
+  --shadow-deep: rgb(0 0 0 / 16%);
+
+  --font: "Rubik", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-num: "Mulish", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --font-serif: "Noto Serif TC", "PMingLiU", serif;
+  --font-sign: "Zeyada", cursive;
+  --shadow-card: 0 2px 12px rgb(0 0 0 / 6%);
+  --shadow-pop: -8px 20px 24px rgb(74 85 101 / 12%), 0 4px 8px rgb(0 0 0 / 4%), 0 0 0 1px rgb(74 85 101 / 6%);
+}

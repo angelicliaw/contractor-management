@@ -1,0 +1,32 @@
+<!-- 完工與結案（申請端）（RWD） -->
+<div class="content">
+  <div class="section-head row jc-e ai-e">
+    <div class="row ai-c flex-1">
+      <h2 class="section-title">待辦事項</h2>
+    </div>
+  </div>
+  <div class="task-list">
+    <article class="task"><div class="task__body"><span class="task__meta">完工與結案｜B棟 3F-301</span><strong class="task__title">CW-2026-0128｜施工已完成</strong><span class="task__time">施工期限 2026-12-31</span></div><div class="task__actions"><button type="button" class="task__action" data-action="完工申報"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-task-done-01"/></svg>完工申報</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">完工與結案｜A棟 15F</span><strong class="task__title">CW-2026-0113｜驗收退回改善</strong><span class="task__time">改善期限 2026-12-18 17:00</span></div><div class="task__actions"><button type="button" class="task__action" data-action="重新申報"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-task-done-01"/></svg>重新申報</button></div></article>
+  </div>
+  <hr>
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">完工與結案</h2>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">可申報</button><button type="button" class="segmented__item" role="tab" aria-selected="false">待驗收</button><button type="button" class="segmented__item" role="tab" aria-selected="false">退回改善</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已結案</button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:130px"><col><col style="width:130px"><col style="width:120px"><col style="width:120px"><col style="width:110px"><col style="width:110px"><col style="width:120px"><col style="width:56px"></colgroup><thead><tr><th scope="col">施工單</th><th scope="col">位置</th><th scope="col">施工期間</th><th scope="col">申報時間</th><th scope="col">驗收時間</th><th scope="col">應退金額</th><th scope="col">狀態</th><th scope="col">動作</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>CW-2026-0128</td><td>B棟 3F-301</td><td>12/01–12/31</td><td>—</td><td>—</td><td>—</td><td><span class="tag tag--theme">施工中</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="完工申報"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-task-done-01"/></svg>完工申報</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0113</td><td>A棟 15F</td><td>11/20–12/10</td><td>12-10 16:30</td><td>12-15 14:00</td><td>—</td><td><span class="tag tag--error">退回改善</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="重新申報"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-task-done-01"/></svg>重新申報</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0126</td><td>A棟 1F 機房</td><td>12/12–12/13</td><td>12-13 15:00</td><td>12-16 10:00</td><td>—</td><td><span class="tag tag--progress">待驗收</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0106</td><td>B棟 5F</td><td>11/15–12/05</td><td>12-12 11:20</td><td>12-13 10:00</td><td>—</td><td><span class="tag tag--purple">驗收中</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0104</td><td>B棟 6F</td><td>11/10–11/12</td><td>11-12 17:00</td><td>12-11 15:30</td><td>NT$20,000</td><td><span class="tag tag--success">已結案</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="結算明細"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-license-draft"/></svg>結算明細</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

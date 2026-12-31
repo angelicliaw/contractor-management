@@ -1,0 +1,56 @@
+<!-- 完工申報（申請端）RWD） -->
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon c-text-primary" aria-hidden="true"><use href="#i-arrow-left-line"/></svg></button>
+      <div class="col flex-1">
+        <h1 class="text-24 fw-700 lh-32 c-text-primary">完工申報｜CW-2026-0128</h1>
+      </div>
+      <button type="button" class="btn btn--filled btn--superior" data-action="送出完工申報">送出完工申報</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">申報前檢查</h2>
+      <div class="col py-8 pl-20 bg-surface-background r-8">
+        <dl class="dl">
+          <div class="dl__row dl__row--lined"><dt>違規紀錄</dt><dd>✓ 無未結案違規</dd></div>
+          <div class="dl__row dl__row--lined"><dt>停工</dt><dd>✓ 無停工</dd></div>
+          <div class="dl__row dl__row--lined"><dt>施工期間</dt><dd>2026-12-01 ～ 12-31｜08:00–17:00</dd></div>
+        </dl>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">施工單資訊</h2>
+    <div class="col py-8 pl-20 bg-surface-background r-8">
+      <dl class="dl">
+        <div class="dl__row dl__row--lined"><dt>施工單</dt><dd>CW-2026-0128</dd></div>
+        <div class="dl__row dl__row--lined"><dt>申請單位</dt><dd>富邦人壽｜B棟 3F-301</dd></div>
+        <div class="dl__row dl__row--lined"><dt>承攬商</dt><dd>永豐營造</dd></div>
+        <div class="dl__row dl__row--lined"><dt>施工類型</dt><dd>室內裝修</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">完工申報</h2>
+    <div class="field"><span class="field__label"><i class="req">*</i>實際完工日</span><button type="button" class="control range range--single" data-range="date" data-start="2026.12.14"><span>2026.12.14</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    <div class="col gap-16 px-12">
+      <div class="field files"><span class="field__label"><i class="req">*</i>竣工圖</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>保固書</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+      <div class="field files"><span class="field__label">檢測報告（選填）</span><div class="file" data-upload="file"><button type="button" class="btn btn--outlined btn--subordinate" data-action="上傳"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-upload"/></svg>上傳</button></div></div>
+    </div>
+    <div class="col px-12">
+      <label class="field" for="v-completion-f-2"><span class="field__label"><i class="req">*</i>完成項目說明</span><span class="control control--area"><textarea id="v-completion-f-2">室內裝修全部完成：天花板、隔間、照明、地坪。</textarea></span></label>
+    </div>
+    <div class="field"><span class="field__label">竣工照片</span><div class="row gap-8 uploads"><span class="photo"></span><button type="button" class="photo photo--add" data-upload="image" aria-label="新增照片">＋</button></div></div>
+    <fieldset class="field choices"><legend class="field__label"><i class="req">*</i>清潔復原自評</legend><div class="choices__row"><label class="choice"><input type="checkbox" id="v-completion-c-4" name="v-completion-g-3" value="施工區域已清潔" checked><span>施工區域已清潔</span></label><label class="choice"><input type="checkbox" id="v-completion-c-5" name="v-completion-g-3" value="公共區域已復原" checked><span>公共區域已復原</span></label><label class="choice"><input type="checkbox" id="v-completion-c-6" name="v-completion-g-3" value="廢棄物已清運" checked><span>廢棄物已清運</span></label></div></fieldset>
+    <fieldset class="field choices"><div class="choices__row"><label class="choice"><input type="checkbox" id="v-completion-c-8" name="v-completion-g-7" value="本人確認申報內容屬實，並同意物業安排完工驗收（需雙方現場簽名）" checked><span>本人確認申報內容屬實，並同意物業安排完工驗收（需雙方現場簽名）</span></label></div></fieldset>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">處理紀錄</h2>
+    <ol class="timeline">
+      <li><h3>施工中</h3><time>2026-12-01  08:05</time><dl class="dl dl--compact"><div class="dl__row"><dt>處理人員</dt><dd>系統</dd></div><div class="dl__row"><dt>說明</dt><dd>首日進場查核完成</dd></div></dl></li>
+    </ol>
+  </section>
+</div>

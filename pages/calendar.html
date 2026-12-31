@@ -1,0 +1,41 @@
+<!-- 施工行事曆（物業端）（RWD） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#reviews">施工申請總覽</a><a class="tab is-active" href="#calendar" aria-current="page">施工行事曆</a></nav></div>
+<div class="content">
+  <section class="col p-24 bg-surface-primary r-12">
+    <div class="col gap-16">
+      <div class="row jc-e ai-e">
+        <div class="row gap-8 ai-c flex-1">
+          <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+          <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部樓層" aria-haspopup="listbox"><span class="select__value">全部樓層</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+          <button type="button" class="icon-btn" data-cal="-1" aria-label="往前"><svg class="icon c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_left"/></svg></button>
+          <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined range range--single" data-range="date" data-start="2026.12.08"><span>2026.12.08</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+          <button type="button" class="icon-btn" data-cal="1" aria-label="往後"><svg class="icon c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_right"/></svg></button>
+        </div>
+        <div class="row jc-e ai-c flex-none" style="height:32px"></div>
+      </div>
+      <div class="conflict row gap-12 py-10 pl-16 pr-12 ai-c bg-status-error-light r-8">
+        <svg class="icon icon-20 c-status-error-emphasis" aria-hidden="true"><use href="#i-close-circle-fill"/></svg>
+        <p class="text-14 c-text-primary flex-1">B棟 3F 於 12/10 ～ 12/12 有 2 家承攬商共同作業（永豐營造、聯宏弱電）。依職安法第 27 條之 1，請指定主施工者並召開協議組織會議。</p>
+        <button type="button" class="btn btn--outlined btn--danger" data-action="指定主施工者">指定主施工者</button>
+      </div>
+      <div class="gantt" style="--days:9"><div class="gantt__row gantt__head"><div class="gantt__name"></div><div class="gantt__day">12/08（二）</div><div class="gantt__day">12/09（三）</div><div class="gantt__day">12/10（四）</div><div class="gantt__day">12/11（五）</div><div class="gantt__day">12/12（六）</div><div class="gantt__day">12/13（日）</div><div class="gantt__day">12/14（一）</div><div class="gantt__day">12/15（二）</div><div class="gantt__day">12/16（三）</div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 1F 大廳</div><div class="gantt__lane"><button type="button" class="bar bar--cyan" style="left:564px;width:272px" data-bar="CW-0125｜崇友電梯">CW-0125｜崇友電梯</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 1F 卸貨碼頭</div><div class="gantt__lane"><button type="button" class="bar bar--gray" style="left:564px;width:132px" data-bar="卸貨｜CW-0125">卸貨｜CW-0125</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 貨梯</div><div class="gantt__lane"><button type="button" class="bar bar--gray" style="left:564px;width:132px" data-bar="貨梯｜CW-0125">貨梯｜CW-0125</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 8F</div><div class="gantt__lane"></div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 10F</div><div class="gantt__lane"></div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 12F</div><div class="gantt__lane"><button type="button" class="bar bar--inactive" style="left:984px;width:272px" data-bar="CW-0131｜宏達機電（審核中）">CW-0131｜宏達機電（審核中）</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 15F</div><div class="gantt__lane"><button type="button" class="bar bar--theme" style="left:4px;width:412px" data-bar="CW-0119｜全興拆除">CW-0119｜全興拆除</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">A棟 RF</div><div class="gantt__lane"></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 B1 機房</div><div class="gantt__lane"><button type="button" class="bar bar--red" style="left:4px;width:1252px" data-bar="CW-0122｜大安機電（停工）">CW-0122｜大安機電（停工）</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 1F 大廳</div><div class="gantt__lane"></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 3F</div><div class="gantt__lane"><button type="button" class="bar bar--theme" style="left:4px;width:272px" data-bar="CW-0128｜永豐營造">CW-0128｜永豐營造</button><button type="button" class="bar bar--error bar--filled" style="left:284px;width:412px" data-bar="共同作業｜永豐營造、聯宏弱電">共同作業｜永豐營造、聯宏弱電</button><button type="button" class="bar bar--theme" style="left:704px;width:552px" data-bar="CW-0128｜永豐營造">CW-0128｜永豐營造</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 5F</div><div class="gantt__lane"></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 6F</div><div class="gantt__lane"></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 貨梯</div><div class="gantt__lane"><button type="button" class="bar bar--gray" style="left:144px;width:132px" data-bar="貨梯｜CW-0128">貨梯｜CW-0128</button><button type="button" class="bar bar--gray" style="left:844px;width:132px" data-bar="貨梯｜CW-0128">貨梯｜CW-0128</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 卸貨碼頭</div><div class="gantt__lane"><button type="button" class="bar bar--gray" style="left:284px;width:132px" data-bar="卸貨｜CW-0133">卸貨｜CW-0133</button></div></div>
+        <div class="gantt__row"><div class="gantt__name">B棟 RF</div><div class="gantt__lane"></div></div>
+      </div>
+    </div>
+  </section>
+</div>

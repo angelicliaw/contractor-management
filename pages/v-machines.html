@@ -1,0 +1,34 @@
+<!-- 公司與名冊－機具名冊（申請端）（RWD） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#v-company">公司資料</a><a class="tab" href="#v-people">人員名冊</a><a class="tab" href="#v-vehicles">車輛名冊</a><a class="tab is-active" href="#v-machines" aria-current="page">機具名冊</a></nav></div>
+<div class="content">
+  <div class="section-head row jc-e ai-e">
+    <div class="row ai-c flex-1">
+      <h2 class="section-title">待辦事項</h2>
+    </div>
+  </div>
+  <div class="task-list">
+    <article class="task"><div class="task__body"><span class="task__meta">檢驗即將到期 · 挖掘機</span><strong class="task__title">EXC-0105</strong><span class="task__time">合格檢驗報告 2027-01-15 到期</span></div><div class="task__actions"><button type="button" class="task__action" data-action="更新資料"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-license-draft"/></svg>更新資料</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">檢驗報告已過期 · 電焊機</span><strong class="task__title">WLD-0088</strong><span class="task__time">已過期，無法加入施工申請</span></div><div class="task__actions"><button type="button" class="task__action" data-action="更新資料"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-pen-01"/></svg>更新資料</button></div></article>
+  </div>
+  <hr>
+  <div class="section-head row ai-s">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">機具名冊</h2>
+    <button type="button" class="btn btn--text btn--superior" data-action="新增機具"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-add-line"/></svg>新增機具</button>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">可入場</button><button type="button" class="segmented__item" role="tab" aria-selected="false">即將到期</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已過期</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部機具種類" aria-haspopup="listbox"><span class="select__value">全部機具種類</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:144px"><col style="width:120px"><col><col style="width:110px"><col style="width:100px"><col style="width:80px"><col style="width:40px"></colgroup><thead><tr><th aria-sort="none"><button type="button" class="th-sort" data-sort="0">設備編號<svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-table_sort"/></svg></button></th><th scope="col">機具種類</th><th scope="col">廠牌型號</th><th scope="col">檢驗有效至</th><th scope="col">狀態</th><th scope="col">動作</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>GEN-0231</td><td>發電機</td><td>本田 EU70is</td><td>2027-03-31</td><td><span class="tag tag--success">可入場</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="編輯"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-pen-01"/></svg>編輯</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>EXC-0105</td><td>挖掘機</td><td>小松 PC30</td><td>2027-01-15</td><td><span class="tag tag--warning">即將到期</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="編輯"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-pen-01"/></svg>編輯</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>LFT-0312</td><td>高空作業車</td><td>Genie GS-1932</td><td>2027-06-30</td><td><span class="tag tag--success">可入場</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="編輯"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-pen-01"/></svg>編輯</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>WLD-0088</td><td>電焊機</td><td>林肯 Power MIG 256</td><td>2026-12-01</td><td><span class="tag tag--error">已過期</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="編輯"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-pen-01"/></svg>編輯</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

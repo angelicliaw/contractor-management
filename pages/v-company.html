@@ -1,0 +1,68 @@
+<!-- 公司與名冊－公司資料（申請端）（RWD） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab is-active" href="#v-company" aria-current="page">公司資料</a><a class="tab" href="#v-people">人員名冊</a><a class="tab" href="#v-vehicles">車輛名冊</a><a class="tab" href="#v-machines">機具名冊</a></nav></div>
+<div class="content content--narrow">
+  <header class="card-head card-head--fixed col p-24 bb bc-border-tertiary">
+    <div class="row gap-12 ai-c">
+      <h1 class="text-24 fw-700 lh-32 c-text-primary">公司資料</h1>
+      <span class="flex-1"></span>
+      <button type="button" class="btn btn--filled btn--superior" data-action="儲存變更">儲存變更</button>
+    </div>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">承攬資格</h2>
+      <div class="alert alert--info"><svg class="icon c-status-info" aria-hidden="true"><use href="#i-information-fill"/></svg><div><strong>可施工地點由物業設定</strong><span>如需新增施工地點，請聯繫物業管理中心調整。</span></div></div>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="v-company-f-1"><span class="field__label">帳號類型</span><span class="control control--plain"><input id="v-company-f-1" type="text" value="承攬商" readonly></span></label></div>
+        <div class="flex-1"><label class="field" for="v-company-f-2"><span class="field__label">承攬狀態</span><span class="control control--plain"><input id="v-company-f-2" type="text" value="正常" readonly></span></label></div>
+      </div>
+      <label class="field" for="v-company-f-3"><span class="field__label">可施工地點</span><span class="control control--plain"><input id="v-company-f-3" type="text" value="A棟 3F–5F、B棟 全區（由物業核准設定）" readonly></span></label>
+      <div class="pair row gap-16 ai-s">
+        <div class="flex-1"><label class="field" for="v-company-f-4"><span class="field__label">核准日期</span><span class="control control--plain"><input id="v-company-f-4" type="text" value="2025-04-10" readonly></span></label></div>
+        <div class="flex-1"><label class="field" for="v-company-f-5"><span class="field__label">帳戶電子信箱</span><span class="control control--plain"><input id="v-company-f-5" type="text" value="service@yongfeng.com.tw" readonly></span></label></div>
+      </div>
+    </section>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">公司基本資料</h2>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="v-company-f-6"><span class="field__label"><i class="req">*</i>公司全稱</span><span class="control"><input id="v-company-f-6" type="text" value="永豐營造股份有限公司"></span></label></div>
+      <div class="flex-1"><label class="field" for="v-company-f-7"><span class="field__label"><i class="req">*</i>統一編號</span><span class="control"><input id="v-company-f-7" type="text" value="22099131"></span></label></div>
+    </div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="v-company-f-8"><span class="field__label"><i class="req">*</i>發票抬頭</span><span class="control"><input id="v-company-f-8" type="text" value="永豐營造股份有限公司"></span></label></div>
+      <div class="flex-1"><label class="field" for="v-company-f-9"><span class="field__label"><i class="req">*</i>公司電話</span><span class="control"><input id="v-company-f-9" type="text" value="02-2771-5566"></span></label></div>
+    </div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="v-company-f-10"><span class="field__label"><i class="req">*</i>公司負責人</span><span class="control"><input id="v-company-f-10" type="text" value="陳永豐"></span></label></div>
+      <div class="flex-1"><label class="field" for="v-company-f-11"><span class="field__label"><i class="req">*</i>服務項目／專利技術</span><span class="control"><input id="v-company-f-11" type="text" value="營造工程、室內裝修"></span></label></div>
+    </div>
+    <div class="pair row gap-16 ai-s">
+      <div class="flex-1"><label class="field" for="v-company-f-12"><span class="field__label"><i class="req">*</i>業務聯絡人</span><span class="control"><input id="v-company-f-12" type="text" value="陳志明"></span></label></div>
+      <div class="flex-1"><label class="field" for="v-company-f-13"><span class="field__label"><i class="req">*</i>聯絡人手機</span><span class="control"><input id="v-company-f-13" type="text" value="0912-345-678"></span></label></div>
+    </div>
+    <label class="field" for="v-company-f-14"><span class="field__label"><i class="req">*</i>聯絡人信箱</span><span class="control"><input id="v-company-f-14" type="text" value="chen@yongfeng.com.tw"></span></label>
+  </section>
+  <section class="col gap-16 p-24 bg-surface-primary r-12">
+    <h2 class="section-title">資格文件</h2>
+    <div class="col gap-16">
+      <div class="field files"><span class="field__label"><i class="req">*</i>公司登記證明／營業執照</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">營業登記證明.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>勞健保投保證明</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">勞保投保證明_202612.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2026.02.01"><span>2026.02.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.01.31"><span>2027.01.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>意外險／公共意外責任險</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">公共意外責任險保單.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2026.07.01"><span>2026.07.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2027.06.30"><span>2027.06.30</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>專業許可證明</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">營造業登記證.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+      <div class="row gap-16 ai-s">
+        <div class="flex-1"><div class="field"><span class="field__label">發證日期（選填）</span><button type="button" class="control range range--single" data-range="date" data-start="2023.04.01"><span>2023.04.01</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+        <div class="flex-1"><div class="field"><span class="field__label"><i class="req">*</i>有效期限</span><button type="button" class="control range range--single" data-range="date" data-start="2028.03.31"><span>2028.03.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div></div>
+      </div>
+      <div class="field files"><span class="field__label"><i class="req">*</i>承攬商安全衛生同意書</span><div class="file"><svg class="icon icon-18 c-text-primary" aria-hidden="true"><use href="#i-attach_file"/></svg><span class="file__name">安全衛生同意書_簽署版.pdf</span><button type="button" class="icon-btn icon-btn--sm" data-file-remove aria-label="移除"><svg class="icon icon-18 c-status-error" aria-hidden="true"><use href="#i-close-line"/></svg></button></div></div>
+    </div>
+  </section>
+</div>

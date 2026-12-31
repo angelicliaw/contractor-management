@@ -1,0 +1,23 @@
+<!-- 完工與結案－待驗收（物業端 ）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab is-active" href="#acceptance" aria-current="page">待驗收</a><a class="tab" href="#acceptance-records">驗收紀錄</a><a class="tab" href="#deposits">保證金結算</a><a class="tab" href="#closed">已結案</a></nav></div>
+<div class="content">
+  <div class="section-head row ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">待驗收列表</h2>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">待排定</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已排定</button><button type="button" class="segmented__item" role="tab" aria-selected="false">退回改善</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:130px"><col><col style="width:110px"><col style="width:110px"><col style="width:110px"><col style="width:110px"><col style="width:90px"><col style="width:100px"><col style="width:110px"><col style="width:56px"></colgroup><thead><tr><th scope="col">施工單</th><th scope="col">申請單位</th><th scope="col">承攬商</th><th scope="col">位置</th><th scope="col">申報時間</th><th scope="col">驗收時間</th><th scope="col">驗收人員</th><th scope="col">狀態</th><th scope="col">動作</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>CW-2026-0119</td><td>中華電信</td><td>全興拆除</td><td>A棟 15F</td><td>12-10 16:30</td><td>12-15 14:00</td><td>林益凡</td><td><span class="tag tag--purple">驗收中</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="驗收"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>驗收</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0128</td><td>富邦人壽</td><td>永豐營造</td><td>B棟 3F-301</td><td>12-14 17:10</td><td>—</td><td>—</td><td><span class="tag tag--warning">待排定</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="排定驗收"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-date-time"/></svg>排定驗收</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0125</td><td>統一超商</td><td>崇友電梯</td><td>A棟 1F 機房</td><td>12-13 15:00</td><td>12-16 10:00</td><td>李安全</td><td><span class="tag tag--progress">待驗收</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>CW-2026-0116</td><td>國泰世華</td><td>大安室內設計</td><td>B棟 5F</td><td>12-12 11:20</td><td>12-13 10:00</td><td>林益凡</td><td><span class="tag tag--error">退回改善</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>

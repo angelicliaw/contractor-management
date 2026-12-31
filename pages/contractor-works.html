@@ -1,0 +1,40 @@
+<!-- 承攬商詳情－施工紀錄（物業端）（桌面） -->
+<div class="content">
+  <header class="card-head card-head--fixed col gap-12 pt-24 px-24 bb bc-border-tertiary">
+    <div class="row gap-8 ai-c" style="min-height:68px">
+      <button type="button" class="icon-btn" data-back aria-label="返回"><svg class="icon c-text-primary" aria-hidden="true"><use href="#i-arrow-left-line"/></svg></button>
+      <div class="row gap-12 ai-c flex-1">
+        <h1 class="text-24 fw-700 lh-32 c-text-primary">全興拆除有限公司</h1>
+        <span class="tag tag--success">正常</span>
+      </div>
+      <button type="button" class="btn btn--text btn--danger" data-action="停權">停權</button>
+      <button type="button" class="btn btn--outlined btn--subordinate" data-action="編輯可施工地點">編輯可施工地點</button>
+    </div>
+    <nav class="tabs"><a class="tab" href="#contractor-info">基本資料與資格</a><a class="tab" href="#contractor-roster">名冊</a><a class="tab is-active" href="#contractor-works" aria-current="page">施工紀錄</a><a class="tab" href="#contractor-violations">違規與記點</a></nav>
+  </header>
+  <section class="card-body col bg-surface-primary">
+    <section class="col gap-16 p-24">
+      <h2 class="section-title">施工紀錄</h2>
+      <div class="alert alert--warning"><svg class="icon c-status-warning" aria-hidden="true"><use href="#i-error"/></svg><div><strong>已達暫停受理門檻</strong><span>12 個月內累計 11 點，已達 10 點暫停受理門檻，暫停受理新的施工申請。</span></div></div>
+      <section class="col gap-16 r-12">
+        <div class="toolbar row jc-e ai-s">
+          <div class="filters row ai-c flex-1">
+            <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">進行中</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已結案</button></div>
+          </div>
+        </div>
+        <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+          <div class="table-scroll"><table class="table" style="min-width:1104px"><colgroup><col style="width:140px"><col><col style="width:130px"><col style="width:110px"><col style="width:170px"><col style="width:100px"><col style="width:56px"></colgroup><thead><tr><th scope="col">施工單</th><th scope="col">工程名稱</th><th scope="col">發包單位</th><th scope="col">施工位置</th><th scope="col">施工期間</th><th scope="col">狀態</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+              <tbody>
+                <tr><td>CW-2026-0119</td><td>15F 廢棄物清運</td><td>中華電信</td><td>A棟 15F</td><td>2026-11-20 ~ 12-10</td><td><span class="tag tag--purple">驗收中</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>CW-2026-0118</td><td>15F 辦公室隔間拆除</td><td>中華電信</td><td>A棟 15F</td><td>2026-12-01 ~ 12-20</td><td><span class="tag tag--error">停工</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>CW-2026-0094</td><td>3F 隔間拆除</td><td>新光人壽</td><td>A棟 3F</td><td>2026-10-05 ~ 10-18</td><td><span class="tag tag--inactive">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>CW-2026-0071</td><td>12F 天花板拆除</td><td>誠品生活</td><td>A棟 12F</td><td>2026-08-10 ~ 08-22</td><td><span class="tag tag--inactive">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>CW-2026-0052</td><td>1F 店面拆除</td><td>統一超商</td><td>A棟 1F-105</td><td>2026-06-01 ~ 06-07</td><td><span class="tag tag--inactive">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+                <tr><td>CW-2026-0033</td><td>8F 地坪拆除</td><td>物業自行發包</td><td>A棟 8F</td><td>2026-04-12 ~ 04-20</td><td><span class="tag tag--inactive">已結案</span></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+              </tbody></table></div>
+          <div class="pagination"></div>
+        </div>
+      </section>
+    </section>
+  </section>
+</div>

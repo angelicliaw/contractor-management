@@ -1,0 +1,38 @@
+<!-- 施工監督－違規紀錄（物業端）（桌面） -->
+<div class="page-tabs"><nav class="tabs"><a class="tab" href="#inspections">巡查任務</a><a class="tab" href="#inspection-records">巡查紀錄</a><a class="tab is-active" href="#violations" aria-current="page">違規紀錄</a><a class="tab" href="#stop-work">停工管理</a></nav></div>
+<div class="content">
+  <div class="section-head row jc-e ai-e">
+    <div class="row ai-c flex-1">
+      <h2 class="section-title">待辦事項</h2>
+    </div>
+  </div>
+  <div class="task-list">
+    <article class="task"><div class="task__body"><span class="task__meta">高處作業未佩掛安全帶 · B棟 3F-301</span><strong class="task__title">VI-1215-01｜永豐營造</strong><span class="task__time">回報時間 2026-12-15 15:30</span></div><div class="task__actions"><button type="button" class="task__action task__action--danger" data-action="退回改善"><svg class="icon icon-16 c-status-error" aria-hidden="true"><use href="#i-cross-circle"/></svg>退回改善</button><button type="button" class="task__action" data-action="確認改善"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>確認改善</button></div></article>
+    <article class="task"><div class="task__body"><span class="task__meta">動火作業未備滅火器 · B棟 B1 機房</span><strong class="task__title">VI-1213-01｜大安機電</strong><span class="task__time">回報時間 2026-12-14 10:05</span></div><div class="task__actions"><button type="button" class="task__action task__action--danger" data-action="退回改善"><svg class="icon icon-16 c-status-error" aria-hidden="true"><use href="#i-cross-circle"/></svg>退回改善</button><button type="button" class="task__action" data-action="確認改善"><svg class="icon icon-16 c-text-theme" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>確認改善</button></div></article>
+  </div>
+  <hr>
+  <div class="section-head row gap-8 ai-c">
+    <h2 class="text-16 fw-500 lh-24 c-text-tertiary flex-1">違規紀錄列表</h2>
+    <button type="button" class="btn btn--text btn--subordinate" data-action="違規設定"><svg class="icon icon-18 c-text-secondary" aria-hidden="true"><use href="#i-settings-01"/></svg>違規設定</button>
+    <button type="button" class="btn btn--text btn--superior" data-action="新增違規"><svg class="icon icon-18 c-text-theme" aria-hidden="true"><use href="#i-add-line"/></svg>新增違規</button>
+  </div>
+  <div class="toolbar row jc-e ai-s">
+    <div class="filters row gap-8 ai-c flex-1">
+      <div class="segmented" role="tablist"><button type="button" class="segmented__item is-active" role="tab" aria-selected="true">全部</button><button type="button" class="segmented__item" role="tab" aria-selected="false">待改善</button><button type="button" class="segmented__item" role="tab" aria-selected="false">待確認</button><button type="button" class="segmented__item" role="tab" aria-selected="false">逾期未改善</button><button type="button" class="segmented__item" role="tab" aria-selected="false">已結案</button></div>
+      <div class="flex-none" style="width:160px"><button type="button" class="control control--outlined select" data-select="全部建物" aria-haspopup="listbox"><span class="select__value">全部建物</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-keyboard_arrow_down"/></svg></button></div>
+      <div class="flex-none" style="width:240px"><button type="button" class="control control--outlined range" data-range="date" data-start="2026.12.01" data-end="2026.12.31"><span>2026.12.01</span><svg class="range__sep" aria-hidden="true"><use href="#i-range-arrow"/></svg><span>2026.12.31</span><svg class="icon icon-20 c-text-quaternary" aria-hidden="true"><use href="#i-calendar_today"/></svg></button></div>
+    </div>
+  </div>
+  <div class="table-card col gap-12 pb-12 bg-surface-primary r-12">
+    <div class="table-scroll"><table class="table" style="min-width:1152px"><colgroup><col style="width:130px"><col style="width:116px"><col style="width:130px"><col style="width:120px"><col><col style="width:80px"><col style="width:60px"><col style="width:90px"><col style="width:120px"><col style="width:80px"><col style="width:56px"></colgroup><thead><tr><th scope="col">違規編號</th><th scope="col">發生時間</th><th scope="col">施工單</th><th scope="col">承攬商</th><th scope="col">違規類型</th><th scope="col">等級</th><th scope="col">記點</th><th scope="col">改善期限</th><th scope="col">狀態</th><th scope="col">動作</th><th scope="col" class="td-icon"><span class="sr-only">檢視</span></th></tr></thead>
+        <tbody>
+          <tr><td>VI-1215-01</td><td>12-15 09:20</td><td>CW-2026-0128</td><td>永豐營造</td><td>高處作業未佩掛安全帶</td><td><span class="tag tag--warning">一般</span></td><td>2</td><td>12-16</td><td><span class="tag tag--progress">待確認</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="確認"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>確認</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>VI-1214-02</td><td>12-14 14:10</td><td>CW-2026-0118</td><td>全興拆除</td><td>開口未設護欄</td><td><span class="tag tag--error">重大</span></td><td>4</td><td>—</td><td><span class="tag tag--warning">待改善</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>VI-1213-01</td><td>12-13 11:30</td><td>CW-2026-0122</td><td>大安機電</td><td>動火作業未備滅火器</td><td><span class="tag tag--error">重大</span></td><td>5</td><td>—</td><td><span class="tag tag--progress">待確認</span></td><td><button type="button" class="btn btn--text btn--superior btn--sm" data-action="確認"><svg class="icon icon-16 c-link-filled" aria-hidden="true"><use href="#i-checkmark-circle-03"/></svg>確認</button></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>VI-1212-03</td><td>12-12 16:00</td><td>CW-2026-0125</td><td>崇友電梯</td><td>材料占用逃生通道</td><td><span class="tag tag--progress">輕微</span></td><td>0</td><td>12-13</td><td><span class="tag tag--success">已結案</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>VI-1210-02</td><td>12-10 10:20</td><td>CW-2026-0119</td><td>全興拆除</td><td>未戴安全帽</td><td><span class="tag tag--progress">輕微</span></td><td>1</td><td>12-11</td><td><span class="tag tag--error">逾期未改善</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+          <tr><td>VI-1208-01</td><td>12-08 15:45</td><td>CW-2026-0116</td><td>大安室內設計</td><td>施工噪音超出許可時段</td><td><span class="tag tag--warning">一般</span></td><td>1</td><td>12-09</td><td><span class="tag tag--success">已結案</span></td><td></td><td class="td-icon"><button type="button" class="icon-btn icon-btn--sm" data-row-view aria-label="檢視"><svg class="icon icon-18 c-text-quaternary" aria-hidden="true"><use href="#i-view"/></svg></button></td></tr>
+        </tbody></table></div>
+    <div class="pagination"></div>
+  </div>
+</div>
